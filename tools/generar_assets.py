@@ -246,10 +246,10 @@ ICONOS = {  # nombre en assets: icono de src/assets/iconos/ del portal
 # ---------------------------------------------------------------- cabeceras de sección
 
 SECCIONES = [  # slug, título, pista
-    ('what-i-do', 'What I do', 'deterministic engine · local AI'),
+    ('what-i-do', 'What I do', 'five areas of work · local AI'),
     ('featured-projects', 'Featured Projects', 'Tarkor · toVeriAI · Workflow · IG'),
     ('products', 'Products', 'Developer · Evaluator'),
-    ('coming-soon', 'Coming soon', 'Voice · Forge · Runtime · Worlds · Atlas'),
+    ('coming-soon', 'Coming soon', 'seven projects under way'),
     ('things-i-code-with', 'Things I code with', 'TypeScript · Java · Python · Rust'),
     ('experience', 'Experience', 'full-stack since 2017'),
     ('my-work-philosophy', 'My Work Philosophy', 'if it isn’t pushed, it doesn’t exist'),
