@@ -145,11 +145,11 @@ Every project has its own page on the [Galivelop portal](https://zeldris.github.
   <tr>
     <td>
       <a href="https://github.com/Zeldris/Galivelop-workflow"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-workflow/portada-mini.webp" width="128" alt=""></a>
-      <strong><a href="https://github.com/Zeldris/Galivelop-workflow">Galivelop-workflow</a></strong> · 🟡 v0.10.0 · next: 1.0 (Management Center)<br>
+      <strong><a href="https://github.com/Zeldris/Galivelop-workflow">Galivelop-workflow</a></strong> · 🟡 v0.10.1 · next: 1.0 (Management Center)<br>
       <sub><b>Tool · Workflow for AI coding agents</b> · Areas: A method for working with AI</sub><br>
       <em>If it isn’t pushed, it doesn’t exist: the way we work with AI, packaged for any project.</em> An open-source workflow for AI coding agents (Claude Code first, also installs for opencode and Codex): lossless hand-offs between sessions, the right skill and model picked before starting, mandatory review before publishing, and fewer tokens without losing quality. Configurable languages, install profiles per person and per role, and interface tests with screenshots and accessibility checks. 14 skills of its own plus 15 by Matt Pocock, 4,189 automated tests, 11 build phases and 4 pilot projects.<br>
       <sub>Bash · Python · Git Hooks · Agent Skills · AGENTS.md</sub><br>
-      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-workflow">Project page</a> · <a href="https://github.com/Zeldris/Galivelop-workflow">Code</a> · <a href="https://github.com/Zeldris/Galivelop-workflow/releases/tag/v0.10.0">v0.10.0</a></sub>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-workflow">Project page</a> · <a href="https://github.com/Zeldris/Galivelop-workflow">Code</a> · <a href="https://github.com/Zeldris/Galivelop-workflow/releases/tag/v0.10.1">v0.10.1</a></sub>
     </td>
   </tr>
   <tr>
@@ -216,7 +216,7 @@ What the workshop will offer, built on what its projects have proven.
 </p>
 
 <details>
-<summary><strong>See the seven projects under way</strong></summary>
+<summary><strong>See the ten projects under way</strong></summary>
 
 <p align="center">
   <picture>
@@ -225,7 +225,7 @@ What the workshop will offer, built on what its projects have proven.
   </picture>
 </p>
 
-Projects already under way that don’t have their own page yet.
+Projects already under way that don’t have their own page on the portal yet.
 
 - **Galivelop Voice Generator** · 2 of 8 phases · next: the real voice engine<br>
   Voices generated with local AI for the workshop’s projects. The whole [portal](https://zeldris.github.io/Portal-Galivelop/en/) can already be listened to with its voices, in Spanish, Galician and English.
@@ -241,6 +241,12 @@ Projects already under way that don’t have their own page yet.
   A shared format and a validator for the files the workshop’s projects pass to each other.
 - **Galivelop Watch** · 0 of 7 phases · next: reading the watch logs<br>
   A report on the temperatures, memory and cooling pauses of each local job.
+- **[GVTerm](https://github.com/Zeldris/galivelop-terminal)** (Galivelop Terminal) · v0.3.0 · next: the 1.0 MVP, tested on real Linux and Windows machines<br>
+  A Claude Code mod: status line, a <code>/gvterm</code> panel with subagents, background work, cost and machine temperatures, plus Galivelop terminal themes and a desktop installer.
+- **[Galivelop ADE](https://github.com/Zeldris/galivelop-ade)** · in design · next: the shell<br>
+  A desktop environment, written in Rust, for working with AI agents on top of the workflow: any repo, one session per worktree, approvals, diffs, git and GitHub, and local models as its main goal.
+- **[GVSDealer](https://github.com/Zeldris/galivelop-shared-dealer)** (Galivelop Share Dealer) · in design<br>
+  Coordination between repos: when one repo needs something from another it asks through GVSDealer, which delivers the request and follows it until it is closed.
 
 </details>
 
