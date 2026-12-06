@@ -247,9 +247,9 @@ ICONOS = {  # nombre en assets: icono de src/assets/iconos/ del portal
 
 SECCIONES = [  # slug, título, pista
     ('what-i-do', 'What I do', 'five areas of work · local AI'),
-    ('featured-projects', 'Featured Projects', 'Tarkor · toVeriAI · Workflow · IG'),
+    ('featured-projects', 'Projects', 'games · apps · services · tools · components'),
     ('products', 'Products', 'Developer · Evaluator'),
-    ('coming-soon', 'Coming soon', 'ten projects under way'),
+    ('coming-soon', 'Coming soon', 'four projects under way'),
     ('things-i-code-with', 'Things I code with', 'TypeScript · Java · Python · Rust'),
     ('experience', 'Experience', 'full-stack since 2017'),
     ('my-work-philosophy', 'My Work Philosophy', 'if it isn’t pushed, it doesn’t exist'),

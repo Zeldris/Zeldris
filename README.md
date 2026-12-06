@@ -24,7 +24,7 @@
 
 - 💼 Full-stack developer since 2017 and, since 2023, senior developer at Orienteed.
 - 🚀 Founder of **[Galivelop](https://zeldris.github.io/Portal-Galivelop/en/)**, a software workshop where we create, research and learn by building ambitious software, in the open.
-- 🧭 Everything lives on the portal: [my profile](https://zeldris.github.io/Portal-Galivelop/en/equipo/alvaro-garcia-grana), [what's new](https://zeldris.github.io/Portal-Galivelop/en/novedades) and the [workshop diary](https://zeldris.github.io/Portal-Galivelop/en/diario). The portal itself is [open source too](https://github.com/Zeldris/Portal-Galivelop).
+- 🧭 Everything lives on the portal: [my profile](https://zeldris.github.io/Portal-Galivelop/en/equipo/alvaro-garcia-grana), [all the projects](https://zeldris.github.io/Portal-Galivelop/en/proyectos), [what's new](https://zeldris.github.io/Portal-Galivelop/en/novedades) and the [workshop diary](https://zeldris.github.io/Portal-Galivelop/en/diario). The portal itself is [open source too](https://github.com/Zeldris/Portal-Galivelop).
 
 <p align="center">
   <picture>
@@ -92,11 +92,11 @@ I design and build software where the deterministic engine calculates the logic 
 
 <strong>Areas of work</strong>: the themes I research and that every project comes back to.
 
-- **Local, responsible AI**: models that run on each person’s own machine, with no accounts or per-use costs, used where they truly add value. <sub>Tarkor · toVeriAI · Galivelop IG</sub>
-- **Worlds that live on their own**: simulated factions, economies and ecosystems that move forward even when nobody is watching, with AI telling the story. <sub>Tarkor</sub>
+- **Local, responsible AI**: models that run on each person’s own machine, with no accounts or per-use costs, used where they truly add value. <sub>Tarkor · toVeriAI · Galivelop IG · Voice Generator · Worlds · Runtime · Model Atlas</sub>
+- **Worlds that live on their own**: simulated factions, economies and ecosystems that move forward even when nobody is watching, with AI telling the story. <sub>Tarkor · Worlds</sub>
 - **Verifiable information**: metrics that explain why content deserves more or less trust, instead of handing down verdicts. <sub>toVeriAI</sub>
-- **From prototype to product**: interface, server, data, testing and deployment, taking an idea all the way to the people who will use it. <sub>Tarkor · toVeriAI · Galivelop IG</sub>
-- **A method for working with AI**: how to work with AI agents for weeks without losing the thread: handoffs, review and measured spend, and sharing what works. <sub>Galivelop-workflow</sub>
+- **From prototype to product**: interface, server, data, testing and deployment, taking an idea all the way to the people who will use it. <sub>Tarkor · toVeriAI · Galivelop IG · GVTerm</sub>
+- **A method for working with AI**: how to work with AI agents for weeks without losing the thread: handoffs, review and measured spend, and sharing what works. <sub>Galivelop-workflow · Artifacts</sub>
 
 </details>
 
@@ -105,12 +105,12 @@ I design and build software where the deterministic engine calculates the logic 
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/section-featured-projects-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/section-featured-projects-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-featured-projects-dark.svg">
-  <img src="assets/section-featured-projects-light.svg" alt="Featured Projects" width="100%">
+  <img src="assets/section-featured-projects-light.svg" alt="Projects" width="100%">
 </picture>
 </p>
 
 <details>
-<summary><strong>See the four projects</strong></summary>
+<summary><strong>See the ten projects</strong></summary>
 
 <p align="center">
   <picture>
@@ -119,9 +119,21 @@ I design and build software where the deterministic engine calculates the logic 
   </picture>
 </p>
 
-Every project has its own page on the [Galivelop portal](https://zeldris.github.io/Portal-Galivelop/en/): what it is, how it works, gallery, tech sheet and roadmap.
+Every project as it stands today, grouped by type as on the portal’s [projects page](https://zeldris.github.io/Portal-Galivelop/en/proyectos): what it is, how it is built, where it is at and what comes next.
+
+<strong>🎮 Games</strong> · 2
 
 <table>
+  <tr>
+    <td>
+      <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-worlds"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-worlds/portada-mini.webp" width="128" alt=""></a>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-worlds">Galivelop Worlds</a></strong> · 🟡 v0.2.0 · next: releasing 0.4<br>
+      <sub><b>Fiction worlds kit</b> · Areas: Worlds that live on their own · Local, responsible AI</sub><br>
+      <em>A kit for making living fictional worlds with local AI.</em> A dependency-free Python package (<code>gworld</code>) to set up a fictional world with its canon and its map, and to retrieve from the canon the facts you need. It takes out of Tarkor what is not Tarkor, so other worlds can use it. 440 automated tests, 2 tagged versions, 3 of 7 phases done.<br>
+      <sub>Python · SQLite · Ollama · bge-m3 · Azgaar’s Fantasy Map Generator</sub><br>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-worlds">Project page</a> · <a href="https://github.com/Zeldris/galivelop-worlds">Code</a> · <a href="https://github.com/Zeldris/galivelop-worlds/releases/tag/v0.2.0">v0.2.0</a></sub>
+    </td>
+  </tr>
   <tr>
     <td>
       <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/tarkor"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/tarkor/portada-mini.webp" width="128" alt=""></a>
@@ -132,6 +144,11 @@ Every project has its own page on the [Galivelop portal](https://zeldris.github.
       <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/tarkor">Project page</a> · <a href="https://github.com/Zeldris/World-Maker-Fantasy">Game code</a> · <a href="https://github.com/Zeldris/Instalador-WMF-Tarkor">Installer code</a></sub>
     </td>
   </tr>
+</table>
+
+<strong>📱 Apps</strong> · 1
+
+<table>
   <tr>
     <td>
       <a href="https://www.toveriai.com"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/toveriai/portada-mini.webp" width="128" alt=""></a>
@@ -142,14 +159,19 @@ Every project has its own page on the [Galivelop portal](https://zeldris.github.
       <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/toveriai">Project page</a> · <a href="https://www.toveriai.com">toveriai.com</a></sub>
     </td>
   </tr>
+</table>
+
+<strong>⚙️ Services</strong> · 2
+
+<table>
   <tr>
     <td>
-      <a href="https://github.com/Zeldris/Galivelop-workflow"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-workflow/portada-mini.webp" width="128" alt=""></a>
-      <strong><a href="https://github.com/Zeldris/Galivelop-workflow">Galivelop-workflow</a></strong> · 🟡 v0.10.1 · next: 1.0 (Management Center)<br>
-      <sub><b>Tool · Workflow for AI coding agents</b> · Areas: A method for working with AI</sub><br>
-      <em>If it isn’t pushed, it doesn’t exist: the way we work with AI, packaged for any project.</em> An open-source workflow for AI coding agents (Claude Code first, also installs for opencode and Codex): lossless hand-offs between sessions, the right skill and model picked before starting, mandatory review before publishing, and fewer tokens without losing quality. Configurable languages, install profiles per person and per role, and interface tests with screenshots and accessibility checks. 14 skills of its own plus 15 by Matt Pocock, 4,189 automated tests, 11 build phases and 4 pilot projects.<br>
-      <sub>Bash · Python · Git Hooks · Agent Skills · AGENTS.md</sub><br>
-      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-workflow">Project page</a> · <a href="https://github.com/Zeldris/Galivelop-workflow">Code</a> · <a href="https://github.com/Zeldris/Galivelop-workflow/releases/tag/v0.10.1">v0.10.1</a></sub>
+      <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-voice-generator"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-voice-generator/portada-mini.webp" width="128" alt=""></a>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-voice-generator">Galivelop Voice Generator</a></strong> · 🟡 v0.2.0 · next: voice from a sample and listening<br>
+      <sub><b>Local AI voice generator</b> · Areas: Local, responsible AI</sub><br>
+      <em>Voices generated with local AI for the workshop’s projects.</em> A local service per machine to design, fix and produce voices with AI, shared by several workshop projects: each voice is designed through takes you can compare, one is chosen and the lines are generated with it, without sending anything to a server. Runs on qwentts.cpp with Qwen3-TTS and Vulkan. 880 automated tests, 4 language variants per voice, 2 of 14 phases done.<br>
+      <sub>Python · qwentts.cpp · Qwen3-TTS · Vulkan · ffmpeg · Steam Deck</sub><br>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-voice-generator">Project page</a> · <a href="https://github.com/Zeldris/galivelop-voice-generator">Code</a> · <a href="https://github.com/Zeldris/galivelop-voice-generator/releases/tag/v0.2.0">v0.2.0</a></sub>
     </td>
   </tr>
   <tr>
@@ -164,7 +186,67 @@ Every project has its own page on the [Galivelop portal](https://zeldris.github.
   </tr>
 </table>
 
-Galivelop-workflow and Galivelop IG are open source, and I can set them up and support them in your project: [get in touch](mailto:alvarogarciagrana@gmail.com).
+<strong>🛠️ Tools</strong> · 2
+
+<table>
+  <tr>
+    <td>
+      <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-terminal/portada-mini.webp" width="128" alt=""></a>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal">Galivelop Terminal</a></strong> · 🟡 v1.0.0 · next: installer clean-up<br>
+      <sub><b>Mod, installer and themes for Claude Code in the terminal</b> · Areas: From prototype to product</sub><br>
+      <em>Your terminal, at a glance.</em> GVTerm puts in view, inside Claude Code, what you used to have to ask: project and branch, which model is working, how much context is left, what the subagents are doing and how the CI is going. A mod, a desktop installer for Linux and Windows (AppImage, .deb and .exe) and colour themes for 6 terminal emulators, dark and light. 5 of 6 phases done.<br>
+      <sub>Claude Code plugin · Tauri v2 · Rust · React · Vite</sub><br>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal">Project page</a> · <a href="https://github.com/Zeldris/galivelop-terminal">Code</a> · <a href="https://github.com/Zeldris/galivelop-terminal/releases/tag/v1.0.0">v1.0.0</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/Zeldris/Galivelop-workflow"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-workflow/portada-mini.webp" width="128" alt=""></a>
+      <strong><a href="https://github.com/Zeldris/Galivelop-workflow">Galivelop-workflow</a></strong> · 🟡 v0.10.1 · next: 1.0 (Management Center)<br>
+      <sub><b>Tool · Workflow for AI coding agents</b> · Areas: A method for working with AI</sub><br>
+      <em>If it isn’t pushed, it doesn’t exist: the way we work with AI, packaged for any project.</em> An open-source workflow for AI coding agents (Claude Code first, also installs for opencode and Codex): lossless hand-offs between sessions, the right skill and model picked before starting, mandatory review before publishing, and fewer tokens without losing quality. Configurable languages, install profiles per person and per role, and interface tests with screenshots and accessibility checks. 14 skills of its own plus 15 by Matt Pocock, 4,189 automated tests, 11 build phases and 4 pilot projects.<br>
+      <sub>Bash · Python · Git Hooks · Agent Skills · AGENTS.md</sub><br>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-workflow">Project page</a> · <a href="https://github.com/Zeldris/Galivelop-workflow">Code</a> · <a href="https://github.com/Zeldris/Galivelop-workflow/releases/tag/v0.10.1">v0.10.1</a></sub>
+    </td>
+  </tr>
+</table>
+
+<strong>🧩 Components</strong> · 3
+
+<table>
+  <tr>
+    <td>
+      <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-artifacts"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-artifacts/portada-mini.webp" width="128" alt=""></a>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-artifacts">Galivelop Artifacts</a></strong> · 🟡 v0.1.0 · next: bringing it to the projects that use it<br>
+      <sub><b>Shared format and validator for files passed between projects</b> · Areas: A method for working with AI</sub><br>
+      <em>A shared format and a validator for the files the workshop’s projects pass to each other.</em> Several projects pass JSON files to each other, and each carried its own copy of the checker. This is that checker, written once: it describes a file, validates it, migrates it to the next version and computes a fingerprint that is the same on every machine. No dependencies and no network. 535 automated tests, 14 fixed rules, 12 of 15 plan steps done.<br>
+      <sub>Python · JSON Schema · Canonical JSON (RFC 8785) · CLI</sub><br>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-artifacts">Project page</a> · <a href="https://github.com/Zeldris/galivelop-artifacts">Code</a> · <a href="https://github.com/Zeldris/galivelop-artifacts/releases/tag/v0.1.0">v0.1.0</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-runtime"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-runtime/portada-mini.webp" width="128" alt=""></a>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-runtime">Galivelop Runtime</a></strong> · 🟡 v0.3.0 · next: the Ollama policy<br>
+      <sub><b>Local execution core</b> · Areas: Local, responsible AI</sub><br>
+      <em>The shared core of the local generators: queue, turns and a shared machine lock.</em> A small dependency-free package (<code>grun</code>) that solves once what every local AI generator needs: queueing jobs, waiting for the machine to be free, running them one at a time and keeping a record. 701 automated tests, 3 published protocols, 4 of 9 phases done.<br>
+      <sub>Python · flock · JSON Schema</sub><br>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-runtime">Project page</a> · <a href="https://github.com/Zeldris/galivelop-runtime">Code</a> · <a href="https://github.com/Zeldris/galivelop-runtime/releases/tag/v0.3.0">v0.3.0</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-models"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-models/portada-mini.webp" width="128" alt=""></a>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-models">Model Atlas</a></strong> · 🟡 v0.3.1 · next: measurements<br>
+      <sub><b>Catalogue of local AI models</b> · Areas: Local, responsible AI</sub><br>
+      <em>Which model fits on which machine.</em> A single, versioned and verifiable catalogue of the local AI models the workshop uses and the machines they run on, built to answer one question: which variant of which model fits on this computer. 15 models, 2 reference machines, 4 catalogues merged into one, 241 automated tests, 4 of 5 phases done.<br>
+      <sub>Python · JSON · Hugging Face · Ollama</sub><br>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-models">Project page</a> · <a href="https://github.com/Zeldris/galivelop-models">Code</a></sub>
+    </td>
+  </tr>
+</table>
+
+Everything with a code link is open source, and I can set it up and support it in your project: [get in touch](mailto:alvarogarciagrana@gmail.com).
 
 </details>
 
@@ -216,7 +298,7 @@ What the workshop will offer, built on what its projects have proven.
 </p>
 
 <details>
-<summary><strong>See the ten projects under way</strong></summary>
+<summary><strong>See the four projects under way</strong></summary>
 
 <p align="center">
   <picture>
@@ -227,25 +309,13 @@ What the workshop will offer, built on what its projects have proven.
 
 Projects already under way that don’t have their own page on the portal yet.
 
-- **Galivelop Voice Generator** · 2 of 8 phases · next: the real voice engine<br>
-  Voices generated with local AI for the workshop’s projects. The whole [portal](https://zeldris.github.io/Portal-Galivelop/en/) can already be listened to with its voices, in Spanish, Galician and English.
-- **Galivelop Forge** · 1 of 8 phases · next: the training data<br>
+- **Galivelop Forge** · Component · 1 of 8 phases · next: the training data<br>
   A data and fine-tuning factory for the workshop’s local models.
-- **Galivelop Runtime** · 4 of 7 phases · next: the shared Ollama turn<br>
-  The shared core of the local generators: queue, turns and a shared machine lock.
-- **Galivelop Worlds** · 3 of 7 phases · next: retrieval over the canon’s text (RAG)<br>
-  A kit for making living fictional worlds with local AI.
-- **Model Atlas** · 2 of 5 phases · next: the schemas and the fit<br>
-  Which model fits on which machine.
-- **Galivelop Artifacts** · 3 of 12 phases · next: merging the four copies of the validator<br>
-  A shared format and a validator for the files the workshop’s projects pass to each other.
-- **Galivelop Watch** · 0 of 7 phases · next: reading the watch logs<br>
+- **Galivelop Watch** · Tool · 0 of 7 phases · next: reading the watch logs<br>
   A report on the temperatures, memory and cooling pauses of each local job.
-- **[GVTerm](https://github.com/Zeldris/galivelop-terminal)** (Galivelop Terminal) · v0.3.0 · next: the 1.0 MVP, tested on real Linux and Windows machines<br>
-  A Claude Code mod: status line, a <code>/gvterm</code> panel with subagents, background work, cost and machine temperatures, plus Galivelop terminal themes and a desktop installer.
-- **[Galivelop ADE](https://github.com/Zeldris/galivelop-ade)** · in design · next: the shell<br>
-  A desktop environment, written in Rust, for working with AI agents on top of the workflow: any repo, one session per worktree, approvals, diffs, git and GitHub, and local models as its main goal.
-- **[GVSDealer](https://github.com/Zeldris/galivelop-shared-dealer)** (Galivelop Share Dealer) · in design<br>
+- **[Galivelop ADE](https://github.com/Zeldris/galivelop-ade)** · Tool · 0 of 6 phases · next: the shell, opening a repo and a Claude Code session<br>
+  A local development environment for working with agents on your repos: the workflow status, the changes and the approvals, in a single window.
+- **[GVSDealer](https://github.com/Zeldris/galivelop-shared-dealer)** (Galivelop Share Dealer) · Tool · in design<br>
   Coordination between repos: when one repo needs something from another it asks through GVSDealer, which delivers the request and follows it until it is closed.
 
 </details>
