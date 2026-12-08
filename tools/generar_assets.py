@@ -249,6 +249,7 @@ SECCIONES = [  # slug, título, pista
     ('what-i-do', 'What I do', 'five areas of work · local AI'),
     ('featured-projects', 'Projects', 'games · apps · services · tools · components'),
     ('products', 'Products', 'Developer · Evaluator'),
+    ('downloads', 'Downloads', 'installers · Linux · Windows'),
     ('coming-soon', 'Coming soon', 'four projects under way'),
     ('things-i-code-with', 'Things I code with', 'TypeScript · Java · Python · Rust'),
     ('experience', 'Experience', 'full-stack since 2017'),

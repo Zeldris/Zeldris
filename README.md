@@ -24,7 +24,7 @@
 
 - 💼 Full-stack developer since 2017 and, since 2023, senior developer at Orienteed.
 - 🚀 Founder of **[Galivelop](https://zeldris.github.io/Portal-Galivelop/en/)**, a software workshop where we create, research and learn by building ambitious software, in the open.
-- 🧭 Everything lives on the portal: [my profile](https://zeldris.github.io/Portal-Galivelop/en/equipo/alvaro-garcia-grana), [all the projects](https://zeldris.github.io/Portal-Galivelop/en/proyectos), [what's new](https://zeldris.github.io/Portal-Galivelop/en/novedades) and the [workshop diary](https://zeldris.github.io/Portal-Galivelop/en/diario). The portal itself is [open source too](https://github.com/Zeldris/Portal-Galivelop).
+- 🧭 Everything lives on the portal: [my profile](https://zeldris.github.io/Portal-Galivelop/en/equipo/alvaro-garcia-grana), [all the projects](https://zeldris.github.io/Portal-Galivelop/en/proyectos), [downloads](https://zeldris.github.io/Portal-Galivelop/en/descargas), [what's new](https://zeldris.github.io/Portal-Galivelop/en/novedades) and the [workshop diary](https://zeldris.github.io/Portal-Galivelop/en/diario). The portal itself is [open source too](https://github.com/Zeldris/Portal-Galivelop).
 
 <p align="center">
   <picture>
@@ -177,11 +177,11 @@ Every project as it stands today, grouped by type as on the portal’s [projects
   <tr>
     <td>
       <a href="https://github.com/Zeldris/galivelop-image-generator"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-image-generator/portada-mini.webp" width="128" alt=""></a>
-      <strong><a href="https://github.com/Zeldris/galivelop-image-generator">Galivelop IG</a></strong> · 🟡 v0.8.0 · next: note and discard<br>
+      <strong><a href="https://github.com/Zeldris/galivelop-image-generator">Galivelop IG</a></strong> · 🟡 v0.9.0 · next: workshop, resources and delivery<br>
       <sub><b>Local image-generation service</b> · Areas: Local, responsible AI · From prototype to product</sub><br>
       <em>Ask, try, choose.</em> A local AI image-generation service, one per machine and shared by every workshop project: it takes requests, generates attempts, lets you choose one and delivers it with its manifest. Nothing leaves the machine. Each project describes its brand as a data sheet; in brand mode the service builds and checks the request from it and warns if it breaks the vetoes. Runs on stable-diffusion.cpp with the Steam Deck as its reference machine. 1,951 automated tests, 8 pilot rounds, 7 projects with a brand bible, 6 of 12 phases done.<br>
       <sub>Python · stable-diffusion.cpp · FLUX.2 · Vulkan · CLI</sub><br>
-      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-image-generator">Project page</a> · <a href="https://github.com/Zeldris/galivelop-image-generator">Code</a> · <a href="https://github.com/Zeldris/galivelop-image-generator/releases/tag/v0.8.0">v0.8.0</a></sub>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-image-generator">Project page</a> · <a href="https://github.com/Zeldris/galivelop-image-generator">Code</a> · <a href="https://github.com/Zeldris/galivelop-image-generator/releases/tag/v0.9.0">v0.9.0</a></sub>
     </td>
   </tr>
 </table>
@@ -192,21 +192,21 @@ Every project as it stands today, grouped by type as on the portal’s [projects
   <tr>
     <td>
       <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-terminal/portada-mini.webp" width="128" alt=""></a>
-      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal">Galivelop Terminal</a></strong> · 🟡 v1.0.0 · next: installer clean-up<br>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal">Galivelop Terminal</a></strong> · 🟡 v1.0.5 · next: installer clean-up<br>
       <sub><b>Mod, installer and themes for Claude Code in the terminal</b> · Areas: From prototype to product</sub><br>
       <em>Your terminal, at a glance.</em> GVTerm puts in view, inside Claude Code, what you used to have to ask: project and branch, which model is working, how much context is left, what the subagents are doing and how the CI is going. A mod, a desktop installer for Linux and Windows (AppImage, .deb and .exe) and colour themes for 6 terminal emulators, dark and light. 5 of 6 phases done.<br>
       <sub>Claude Code plugin · Tauri v2 · Rust · React · Vite</sub><br>
-      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal">Project page</a> · <a href="https://github.com/Zeldris/galivelop-terminal">Code</a> · <a href="https://github.com/Zeldris/galivelop-terminal/releases/tag/v1.0.0">v1.0.0</a></sub>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal">Project page</a> · <a href="https://github.com/Zeldris/galivelop-terminal">Code</a> · <a href="https://github.com/Zeldris/galivelop-terminal/releases/tag/v1.0.5">v1.0.5</a> · <a href="#downloads"><b>⬇️ Download</b></a></sub>
     </td>
   </tr>
   <tr>
     <td>
       <a href="https://github.com/Zeldris/Galivelop-workflow"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-workflow/portada-mini.webp" width="128" alt=""></a>
-      <strong><a href="https://github.com/Zeldris/Galivelop-workflow">Galivelop-workflow</a></strong> · 🟡 v0.10.1 · next: 1.0 (Management Center)<br>
+      <strong><a href="https://github.com/Zeldris/Galivelop-workflow">Galivelop-workflow</a></strong> · 🟡 v0.10.2 · next: 0.11, features from the harvests<br>
       <sub><b>Tool · Workflow for AI coding agents</b> · Areas: A method for working with AI</sub><br>
       <em>If it isn’t pushed, it doesn’t exist: the way we work with AI, packaged for any project.</em> An open-source workflow for AI coding agents (Claude Code first, also installs for opencode and Codex): lossless hand-offs between sessions, the right skill and model picked before starting, mandatory review before publishing, and fewer tokens without losing quality. Configurable languages, install profiles per person and per role, and interface tests with screenshots and accessibility checks. 14 skills of its own plus 15 by Matt Pocock, 4,189 automated tests, 11 build phases and 4 pilot projects.<br>
       <sub>Bash · Python · Git Hooks · Agent Skills · AGENTS.md</sub><br>
-      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-workflow">Project page</a> · <a href="https://github.com/Zeldris/Galivelop-workflow">Code</a> · <a href="https://github.com/Zeldris/Galivelop-workflow/releases/tag/v0.10.1">v0.10.1</a></sub>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-workflow">Project page</a> · <a href="https://github.com/Zeldris/Galivelop-workflow">Code</a> · <a href="https://github.com/Zeldris/Galivelop-workflow/releases/tag/v0.10.2">v0.10.2</a></sub>
     </td>
   </tr>
 </table>
@@ -285,6 +285,52 @@ What the workshop will offer, built on what its projects have proven.
     </td>
   </tr>
 </table>
+
+</details>
+
+<a name="downloads"></a>
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/section-downloads-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/section-downloads-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-downloads-dark.svg">
+  <img src="assets/section-downloads-light.svg" alt="Downloads" width="100%">
+</picture>
+</p>
+
+<details>
+<summary><strong>See the downloads</strong></summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/separator-dark.webp">
+    <img src="assets/separator-light.webp" alt="" width="100%">
+  </picture>
+</p>
+
+The installers for what we build in the workshop, one per project and system. Each link points to the exact version and, next to it, you have the SHA256 sums to check that the file is the one we published. Also on the portal’s [downloads page](https://zeldris.github.io/Portal-Galivelop/en/descargas).
+
+<table>
+  <tr>
+    <td>
+      <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-terminal/portada-mini.webp" width="128" alt=""></a>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal">Galivelop Terminal</a></strong> · version 1.0.5<br>
+      <sub>Mod, installer and themes for Claude Code in the terminal</sub><br>
+      🐧 <b>Linux</b>: <a href="https://github.com/Zeldris/galivelop-terminal/releases/download/v1.0.5/galivelop-terminal-linux.AppImage">AppImage</a> · <a href="https://github.com/Zeldris/galivelop-terminal/releases/download/v1.0.5/galivelop-terminal-linux.deb">.deb</a><br>
+      🪟 <b>Windows</b>: <a href="https://github.com/Zeldris/galivelop-terminal/releases/download/v1.0.5/galivelop-terminal-windows.exe">.exe</a><br>
+      <sub>Windows may warn you with SmartScreen because the installer is not signed yet. You can check its SHA256 sum before opening it.</sub><br>
+      <sub><a href="https://github.com/Zeldris/galivelop-terminal/releases/download/v1.0.5/SHA256SUMS">SHA256 sums</a> · <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal">See the Galivelop Terminal page</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <strong>Galivelop Marketplace</strong> · ⚪ Coming soon<br>
+      An installer that will bring together all the workshop installers, so you can pick and install them from one place. It cannot be downloaded yet: when it can, it will show up here.
+    </td>
+  </tr>
+</table>
+
+More installers will arrive as each project gets its own.
 
 </details>
 
