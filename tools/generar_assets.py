@@ -5,7 +5,8 @@ Hoja: docs/marca.md de este repo, que hereda el núcleo de
 https://github.com/Zeldris/Portal-Galivelop/blob/main/docs/marca.md
 (papel con retícula de 24 px, filetes, chaflanes, celeste plano con isobatas, sin degradados;
 Big Shoulders Display para títulos, Literata para frases y JetBrains Mono para datos).
-Movimiento: la deriva de las isobatas y la derrota del banner, y las balizas de «Coming soon»; todo en reposo con prefers-reduced-motion.
+Movimiento (rasgo de la marca en el perfil): la deriva de las isobatas y la derrota en bucle del banner, la rosa de la
+cabecera de Galivelop y las balizas de «Coming soon»; todo en reposo con prefers-reduced-motion.
 
 GitHub muestra los SVG del README como <img>, sin acceso a fuentes externas: cada SVG lleva incrustado un
 subconjunto de las tres fuentes (solo los glifos que usa, con el peso fijado).
@@ -93,13 +94,13 @@ def isobatas(portal: Path) -> str:
 
 
 # ---------------------------------------------------------------- banner
-# Única pieza animada del perfil (docs/marca.md, «Movimiento»): las isobatas derivan despacio, en dos capas
+# Pieza animada del banner (docs/marca.md, «Movimiento»): las isobatas derivan despacio, en dos capas
 # que van en sentidos opuestos. Sin animación (o con reducir movimiento) queda la carta estática de siempre.
 
 DERIVA = ('<style>'
-          '@keyframes deriva{from{transform:translate(-36px,-10px)}to{transform:translate(36px,10px)}}'
-          '.deriva-a,.deriva-b{animation:deriva 18s cubic-bezier(.45,0,.55,1) infinite alternate}'
-          '.deriva-b{animation-duration:26s;animation-direction:alternate-reverse}'
+          '@keyframes deriva{from{transform:translate(-90px,-26px)}to{transform:translate(90px,26px)}}'
+          '.deriva-a,.deriva-b{animation:deriva 11s cubic-bezier(.45,0,.55,1) infinite alternate}'
+          '.deriva-b{animation-duration:14s;animation-direction:alternate-reverse}'
           '@media (prefers-reduced-motion:reduce){.deriva-a,.deriva-b{animation:none}}'
           '</style>')
 
@@ -114,12 +115,15 @@ def isobatas_deriva(portal: Path) -> str:
 # La derrota: el rumbo trazado en la carta, de A Coruña a galivelop.com. Se dibuja una vez al cargar y se queda.
 # El estado final es el de reposo: sin animación (o con reducir movimiento) se ve la línea ya trazada.
 CURVA = 'cubic-bezier(0.2,0.7,0.3,1)'
+# La derrota se traza, se queda, se desvanece y se vuelve a trazar: un ciclo de 12 s, tranquilo.
 DERROTA = ('<style>'
-           '@keyframes trazo{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}'
-           '@keyframes aparece{from{opacity:0}to{opacity:1}}'
-           f'.trazo{{animation:trazo 3.6s {CURVA} .8s both}}'
-           f'.llegada{{animation:aparece .6s {CURVA} 4.2s both}}'
-           '@media (prefers-reduced-motion:reduce){.trazo,.llegada{animation:none}}'
+           '@keyframes trazo{0%{stroke-dashoffset:1}32%,100%{stroke-dashoffset:0}}'
+           '@keyframes llegada{0%,30%{opacity:0}38%,100%{opacity:1}}'
+           '@keyframes ruta{0%,76%{opacity:1}90%,100%{opacity:0}}'
+           f'.trazo{{animation:trazo 12s {CURVA} .8s infinite both}}'
+           f'.llegada{{animation:llegada 12s {CURVA} .8s infinite both}}'
+           '.ruta{animation:ruta 12s linear .8s infinite both}'
+           '@media (prefers-reduced-motion:reduce){.trazo,.llegada,.ruta{animation:none}}'
            '</style>')
 
 
@@ -130,8 +134,8 @@ def derrota(puntos, r=5):
     hitos = ''.join(f'<path d="M{x - 3} {y}H{x + 3}M{x} {y - 3}V{y + 3}" stroke-width="1.5"/>' for x, y in puntos[1:-1])
     return f'''<defs><mask id="trazo" maskUnits="userSpaceOnUse"><path class="trazo" d="{d}" pathLength="1" stroke-dasharray="1" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></mask></defs>
 <g stroke="#fff" fill="none" stroke-linecap="round"><circle cx="{x0}" cy="{y0}" r="{r - 1}" stroke-width="2"/>
-<g mask="url(#trazo)"><path d="{d}" stroke-width="2" stroke-dasharray="7 6"/>{hitos}</g>
-<path class="llegada" d="M{x1} {y1 - r - 3}L{x1 + r + 3} {y1}L{x1} {y1 + r + 3}L{x1 - r - 3} {y1}Z" fill="#fff" stroke="none"/></g>'''
+<g class="ruta"><g mask="url(#trazo)"><path d="{d}" stroke-width="2" stroke-dasharray="7 6"/>{hitos}</g>
+<path class="llegada" d="M{x1} {y1 - r - 3}L{x1 + r + 3} {y1}L{x1} {y1 + r + 3}L{x1 - r - 3} {y1}Z" fill="#fff" stroke="none"/></g></g>'''
 
 
 B_ANTE = 'AI · BRANDING · CUSTOM DEVELOPMENT'
@@ -355,6 +359,34 @@ def stack(t, fuentes, movil):
 '''
 
 
+def rosa(t, cx, cy, R):
+    """Rosa de los vientos de ocho puntas, de trazo, con una aguja que busca el norte y luego oscila."""
+    def punta(ang, largo, ancho):
+        from math import cos, sin, radians
+        a = radians(ang)
+        px, py = cx + largo * sin(a), cy - largo * cos(a)
+        lx, ly = cx + ancho * sin(a - radians(90)), cy - ancho * cos(a - radians(90))
+        rx, ry = cx + ancho * sin(a + radians(90)), cy - ancho * cos(a + radians(90))
+        return f'M{lx:.1f} {ly:.1f}L{px:.1f} {py:.1f}L{rx:.1f} {ry:.1f}'
+    puntas = ''.join(punta(a, R * (1 if a % 90 == 0 else 0.62), R * 0.14) for a in range(0, 360, 45))
+    marcas = ''.join(f'<path d="M{cx} {cy - R - 4}V{cy - R + 1}" transform="rotate({a} {cx} {cy})"/>' for a in range(0, 360, 30))
+    ag, an = R * 0.82, R * 0.16
+    aguja = (f'<path d="M{cx} {cy - ag}L{cx + an} {cy}H{cx - an}Z" fill="{t["celeste"]}" stroke="{t["tinta"]}" stroke-width="1.2" stroke-linejoin="round"/>'
+             f'<path d="M{cx} {cy + ag}L{cx + an} {cy}H{cx - an}Z" fill="{t["superficie"]}" stroke="{t["tinta"]}" stroke-width="1.2" stroke-linejoin="round"/>'
+             f'<circle cx="{cx}" cy="{cy}" r="2.2" fill="{t["tinta"]}"/>')
+    anim = ('<style>'
+            '@keyframes busca{0%{transform:rotate(-150deg)}62%{transform:rotate(9deg)}82%{transform:rotate(-3deg)}100%{transform:rotate(0)}}'
+            '@keyframes oscila{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}'
+            f'.busca,.oscila{{transform-box:fill-box;transform-origin:center}}'
+            f'.busca{{animation:busca 2.6s {CURVA} .4s both}}'
+            '.oscila{animation:oscila 6s ease-in-out 3s infinite alternate both}'
+            '@media (prefers-reduced-motion:reduce){.busca,.oscila{animation:none}}'
+            '</style>')
+    return (f'{anim}<g fill="none" stroke="{t["tinta2"]}" stroke-width="1" stroke-linejoin="round" stroke-opacity="0.55">'
+            f'<circle cx="{cx}" cy="{cy}" r="{R}"/>{marcas}<path d="{puntas}"/></g>'
+            f'<g class="busca"><g class="oscila">{aguja}</g></g>')
+
+
 def cabecera(t, fuentes, n, titulo, pista, movil):
     """Tira de sección: bloque hondo con el número, título y pista de lo que hay dentro."""
     W, H, B = (600, 96, 84) if movil else (1000, 72, 72)
@@ -369,6 +401,8 @@ def cabecera(t, fuentes, n, titulo, pista, movil):
         textos = (f'<text x="{B / 2}" y="49" text-anchor="middle" class="t" font-size="36" fill="#fff">{num}</text>'
                   f'<text x="{B + 24}" y="49" class="t" font-size="36" letter-spacing="0.5" fill="{t["tinta"]}">{tit}</text>'
                   f'<text x="{W - 32}" y="42" text-anchor="end" class="m" font-size="13" letter-spacing="1" fill="{t["tinta2"]}">{pis}</text>')
+    # solo la cabecera de Galivelop lleva la rosa: es la sección principal
+    brujula = '' if n != 1 else (rosa(t, 540, 48, 30) if movil else rosa(t, 596, 36, 24))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{titulo}">
 {css}
 <defs><clipPath id="marco"><path d="{marco}"/></clipPath></defs>
@@ -379,13 +413,14 @@ def cabecera(t, fuentes, n, titulo, pista, movil):
 </g>
 <path d="{marco}" fill="none" stroke="{t['filete']}" stroke-width="1"/>
 {textos}
+{brujula}
 </svg>
 '''
 
 
 # ---------------------------------------------------------------- balizas de «Coming soon»
 # Cada proyecto es un canal con una baliza por fase. Al cargar, el barco avanza hasta la última fase hecha y se
-# queda; las balizas que pasa se rellenan. Es la segunda animación del perfil (docs/marca.md, «Movimiento»).
+# queda meciéndose; las balizas que pasa se rellenan y la siguiente late (docs/marca.md, «Movimiento»).
 
 PROXIMOS = [  # nombre, fases hechas, fases
     ('GALIVELOP FORGE', 1, 8),
@@ -426,21 +461,28 @@ def balizas(t, fuentes, movil):
                 partes.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{t["superficie"]}" stroke="{t["hondo"]}" stroke-width="2"/>')
                 partes.append(f'<circle class="baliza" style="animation-delay:{retraso:.2f}s" cx="{x}" cy="{y}" r="{r}" fill="{t["hondo"]}"/>')
             else:
-                partes.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{t["superficie"]}" stroke="{t["tinta2"]}" stroke-opacity="0.45" stroke-width="2"/>')
+                if k == hechas:  # la siguiente fase: un aro que late despacio
+                    partes.append(f'<circle class="pulso" style="animation-delay:{ini + dur + 0.4:.2f}s" cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{t["celeste"]}" stroke-width="2"/>')
+                partes.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{t["superficie"]}" stroke="{t["celeste"] if k == hechas else t["tinta2"]}" stroke-opacity="{0.9 if k == hechas else 0.45}" stroke-width="2"/>')
         # el barco, visto de lado, navega sobre el canal y se para encima de la última baliza hecha
         e = 1.3 if movil else 1
         claves.append(f'@keyframes rumbo{i}{{from{{transform:translateX({(x0 - xf) / e:.1f}px)}}to{{transform:translateX(0)}}}}')
         partes.append(f'<g transform="translate({xf} {y - r - 3}) scale({e})"><g class="barco" style="animation-name:rumbo{i};'
                       f'animation-duration:{dur if hechas > 1 else 0.01}s;animation-delay:{ini}s">'
+                      f'<g class="vaiven" style="animation-delay:{ini + dur + 0.2:.2f}s">'
                       f'<path d="M-4 -7H4L6 -3H-6Z" fill="{t["superficie"]}" stroke="{t["tinta"]}" stroke-width="1.2" stroke-linejoin="round"/>'
-                      f'<path d="M-13 -3H14L9 3H-9Z" fill="{t["celeste"]}" stroke="{t["tinta"]}" stroke-width="1.2" stroke-linejoin="round"/></g></g>')
+                      f'<path d="M-13 -3H14L9 3H-9Z" fill="{t["celeste"]}" stroke="{t["tinta"]}" stroke-width="1.2" stroke-linejoin="round"/></g></g></g>')
     anim = ('<style>' + ''.join(claves) +
             '@keyframes canal{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}'
             '@keyframes baliza{from{opacity:0}to{opacity:1}}'
             '.canal{animation:canal linear both}'
             '.barco{animation-timing-function:linear;animation-fill-mode:both}'
             '.baliza{animation:baliza .3s ease-out both}'
-            '@media (prefers-reduced-motion:reduce){.canal,.barco,.baliza{animation:none}}'
+            '@keyframes vaiven{from{transform:translateY(0) rotate(0)}to{transform:translateY(-1.5px) rotate(-3deg)}}'
+            '.vaiven{transform-box:fill-box;transform-origin:50% 100%;animation:vaiven 1.8s ease-in-out infinite alternate}'
+            '@keyframes pulso{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(2.1);opacity:0}}'
+            '.pulso{transform-box:fill-box;transform-origin:center;animation:pulso 2.8s ease-out infinite backwards}'
+            '@media (prefers-reduced-motion:reduce){.canal,.barco,.baliza,.vaiven,.pulso{animation:none}.pulso{opacity:0}}'
             '</style>')
     nombres = ', '.join(f'{n.title()} {h} of {f} phases' for n, h, f in PROXIMOS)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="Coming soon: {nombres}">
