@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Genera las imágenes del README (assets/) con la hoja de marca del Portal Galivelop.
 
-Hoja: https://github.com/Zeldris/Portal-Galivelop/blob/main/docs/marca.md
-(papel con retícula de 24 px, filetes, chaflanes, celeste plano con isobatas, sin degradados ni movimiento;
+Hoja: docs/marca.md de este repo, que hereda el núcleo de
+https://github.com/Zeldris/Portal-Galivelop/blob/main/docs/marca.md
+(papel con retícula de 24 px, filetes, chaflanes, celeste plano con isobatas, sin degradados;
 Big Shoulders Display para títulos, Literata para frases y JetBrains Mono para datos).
+Movimiento: solo la deriva lenta de las isobatas del banner, que se para con prefers-reduced-motion.
 
 GitHub muestra los SVG del README como <img>, sin acceso a fuentes externas: cada SVG lleva incrustado un
 subconjunto de las tres fuentes (solo los glifos que usa, con el peso fijado).
@@ -91,6 +93,23 @@ def isobatas(portal: Path) -> str:
 
 
 # ---------------------------------------------------------------- banner
+# Única pieza animada del perfil (docs/marca.md, «Movimiento»): las isobatas derivan despacio, en dos capas
+# que van en sentidos opuestos. Sin animación (o con reducir movimiento) queda la carta estática de siempre.
+
+DERIVA = ('<style>'
+          '@keyframes deriva{from{transform:translate(-36px,-10px)}to{transform:translate(36px,10px)}}'
+          '.deriva-a,.deriva-b{animation:deriva 18s cubic-bezier(.45,0,.55,1) infinite alternate}'
+          '.deriva-b{animation-duration:26s;animation-direction:alternate-reverse}'
+          '@media (prefers-reduced-motion:reduce){.deriva-a,.deriva-b{animation:none}}'
+          '</style>')
+
+
+def isobatas_deriva(portal: Path) -> str:
+    caminos = re.findall(r'<path[^>]*/>', isobatas(portal))
+    finas = ''.join(c for c in caminos if 'stroke-opacity="0.22"' in c)
+    marcadas = ''.join(c for c in caminos if 'stroke-opacity="0.22"' not in c)
+    return f'<g class="deriva-a">{finas}</g><g class="deriva-b">{marcadas}</g>'
+
 
 B_ANTE = 'AI · BRANDING · CUSTOM DEVELOPMENT'
 B_NOMBRE = 'GALIVELOP'
@@ -105,12 +124,13 @@ def banner(t, portal, fuentes):
     marco = chaflan(0.5, 0.5, W - 1, H - 1, 28)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{B_ARIA}">
 {css}
+{DERIVA}
 <defs><clipPath id="marco"><path d="{marco}"/></clipPath></defs>
 <g clip-path="url(#marco)">
 <rect width="{W}" height="{H}" fill="{t['papel']}"/>
 {reticula(t, BX, H)}
 <rect x="{BX}" width="{W - BX}" height="{H}" fill="{t['hondo']}"/>
-<svg x="{BX}" y="0" width="{W - BX}" height="{H}" viewBox="1400 260 800 650" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#fff" stroke-linecap="round">{isobatas(portal)}</g></svg>
+<svg x="{BX}" y="0" width="{W - BX}" height="{H}" viewBox="1400 260 800 650" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#fff" stroke-linecap="round">{isobatas_deriva(portal)}</g></svg>
 </g>
 <path d="{marco}" fill="none" stroke="{t['filete']}" stroke-width="1"/>
 <g transform="translate(48 44) scale(0.375)">{LOGO}</g>
@@ -180,12 +200,13 @@ def banner_movil(t, portal, fuentes):
     marco = chaflan(0.5, 0.5, W - 1, H - 1, 28)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{B_ARIA}">
 {css}
+{DERIVA}
 <defs><clipPath id="marco"><path d="{marco}"/></clipPath></defs>
 <g clip-path="url(#marco)">
 <rect width="{W}" height="{H}" fill="{t['papel']}"/>
 {reticula(t, W, BY)}
 <rect y="{BY}" width="{W}" height="{H - BY}" fill="{t['hondo']}"/>
-<svg x="0" y="{BY}" width="{W}" height="{H - BY}" viewBox="1300 400 1000 120" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#fff" stroke-linecap="round">{isobatas(portal)}</g></svg>
+<svg x="0" y="{BY}" width="{W}" height="{H - BY}" viewBox="1300 400 1000 120" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#fff" stroke-linecap="round">{isobatas_deriva(portal)}</g></svg>
 </g>
 <path d="{marco}" fill="none" stroke="{t['filete']}" stroke-width="1"/>
 <g transform="translate(32 32) scale(0.5)">{LOGO}</g>
