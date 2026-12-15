@@ -257,6 +257,13 @@ Each link points to the exact version and, next to it, you have the SHA256 sums 
 
 Projects already under way that don’t have their own page on the portal yet.
 
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/coming-soon-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/coming-soon-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/coming-soon-dark.svg">
+  <img src="assets/coming-soon-light.svg" alt="Phases done: Forge 1 of 8, Watch 1 of 7, ADE 1 of 6, Marketplace 3 of 7, Share Dealer 4 of 10" width="100%">
+</picture>
+
 - **Galivelop Forge** · Component · 1 of 8 phases · next: the training data<br>
   A data and fine-tuning factory for the workshop’s local models.
 - **Galivelop Watch** · Tool · 1 of 7 phases · next: reading the watch logs<br>

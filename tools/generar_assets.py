@@ -5,7 +5,7 @@ Hoja: docs/marca.md de este repo, que hereda el núcleo de
 https://github.com/Zeldris/Portal-Galivelop/blob/main/docs/marca.md
 (papel con retícula de 24 px, filetes, chaflanes, celeste plano con isobatas, sin degradados;
 Big Shoulders Display para títulos, Literata para frases y JetBrains Mono para datos).
-Movimiento: solo la deriva lenta de las isobatas del banner, que se para con prefers-reduced-motion.
+Movimiento: la deriva de las isobatas y la derrota del banner, y las balizas de «Coming soon»; todo en reposo con prefers-reduced-motion.
 
 GitHub muestra los SVG del README como <img>, sin acceso a fuentes externas: cada SVG lleva incrustado un
 subconjunto de las tres fuentes (solo los glifos que usa, con el peso fijado).
@@ -111,6 +111,29 @@ def isobatas_deriva(portal: Path) -> str:
     return f'<g class="deriva-a">{finas}</g><g class="deriva-b">{marcadas}</g>'
 
 
+# La derrota: el rumbo trazado en la carta, de A Coruña a galivelop.com. Se dibuja una vez al cargar y se queda.
+# El estado final es el de reposo: sin animación (o con reducir movimiento) se ve la línea ya trazada.
+CURVA = 'cubic-bezier(0.2,0.7,0.3,1)'
+DERROTA = ('<style>'
+           '@keyframes trazo{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}'
+           '@keyframes aparece{from{opacity:0}to{opacity:1}}'
+           f'.trazo{{animation:trazo 3.6s {CURVA} .8s both}}'
+           f'.llegada{{animation:aparece .6s {CURVA} 4.2s both}}'
+           '@media (prefers-reduced-motion:reduce){.trazo,.llegada{animation:none}}'
+           '</style>')
+
+
+def derrota(puntos, r=5):
+    """Línea discontinua entre los puntos, con un círculo de salida y un rombo de llegada."""
+    d = 'M' + 'L'.join(f'{x} {y}' for x, y in puntos)
+    (x0, y0), (x1, y1) = puntos[0], puntos[-1]
+    hitos = ''.join(f'<path d="M{x - 3} {y}H{x + 3}M{x} {y - 3}V{y + 3}" stroke-width="1.5"/>' for x, y in puntos[1:-1])
+    return f'''<defs><mask id="trazo" maskUnits="userSpaceOnUse"><path class="trazo" d="{d}" pathLength="1" stroke-dasharray="1" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></mask></defs>
+<g stroke="#fff" fill="none" stroke-linecap="round"><circle cx="{x0}" cy="{y0}" r="{r - 1}" stroke-width="2"/>
+<g mask="url(#trazo)"><path d="{d}" stroke-width="2" stroke-dasharray="7 6"/>{hitos}</g>
+<path class="llegada" d="M{x1} {y1 - r - 3}L{x1 + r + 3} {y1}L{x1} {y1 + r + 3}L{x1 - r - 3} {y1}Z" fill="#fff" stroke="none"/></g>'''
+
+
 B_ANTE = 'AI · BRANDING · CUSTOM DEVELOPMENT'
 B_NOMBRE = 'GALIVELOP'
 B_LEMA = 'Software, brands and AI for businesses, from Galicia.'
@@ -125,6 +148,7 @@ def banner(t, portal, fuentes):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{B_ARIA}">
 {css}
 {DERIVA}
+{DERROTA}
 <defs><clipPath id="marco"><path d="{marco}"/></clipPath></defs>
 <g clip-path="url(#marco)">
 <rect width="{W}" height="{H}" fill="{t['papel']}"/>
@@ -143,6 +167,7 @@ def banner(t, portal, fuentes):
 <text x="{BX + 32}" y="78" fill-opacity="0.8">{B_DATOS[1]}</text>
 <text x="{BX + 32}" y="226" fill-opacity="0.8">{B_DATOS[2]}</text>
 </g>
+{derrota([(BX + 40, 176), (BX + 116, 140), (BX + 196, 158), (BX + 276, 104)])}
 </svg>
 '''
 
@@ -201,6 +226,7 @@ def banner_movil(t, portal, fuentes):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{B_ARIA}">
 {css}
 {DERIVA}
+{DERROTA}
 <defs><clipPath id="marco"><path d="{marco}"/></clipPath></defs>
 <g clip-path="url(#marco)">
 <rect width="{W}" height="{H}" fill="{t['papel']}"/>
@@ -219,6 +245,7 @@ def banner_movil(t, portal, fuentes):
 <text x="32" y="{BY + 44}">{B_DATOS[0]}</text>
 <text x="{W - 32}" y="{BY + 44}" text-anchor="end" fill-opacity="0.8">{B_DATOS[1]}</text>
 </g>
+{derrota([(212, BY + 40), (250, BY + 24), (298, BY + 46), (342, BY + 30)], r=4)}
 </svg>
 '''
 
@@ -356,6 +383,76 @@ def cabecera(t, fuentes, n, titulo, pista, movil):
 '''
 
 
+# ---------------------------------------------------------------- balizas de «Coming soon»
+# Cada proyecto es un canal con una baliza por fase. Al cargar, el barco avanza hasta la última fase hecha y se
+# queda; las balizas que pasa se rellenan. Es la segunda animación del perfil (docs/marca.md, «Movimiento»).
+
+PROXIMOS = [  # nombre, fases hechas, fases
+    ('GALIVELOP FORGE', 1, 8),
+    ('GALIVELOP WATCH', 1, 7),
+    ('GALIVELOP ADE', 1, 6),
+    ('GALIVELOP MARKETPLACE', 3, 7),
+    ('GALIVELOP SHARE DEALER', 4, 10),
+]
+POR_FASE, INICIO, ESCALON = 0.5, 0.6, 0.15  # segundos
+
+
+def balizas(t, fuentes, movil):
+    if movil:
+        W, fila, x0, x1, fs, r = 600, 84, 40, 560, 18, 8
+    else:
+        W, fila, x0, x1, fs, r = 1000, 52, 320, 880, 14, 6
+    H = 24 + fila * len(PROXIMOS) + 8
+    textos = ''.join(n for n, *_ in PROXIMOS) + '0123456789/ ' + 'PHASES'
+    css = estilo(fuentes, {'M': textos})
+    claves, partes = [], []
+    for i, (nombre, hechas, total) in enumerate(PROXIMOS):
+        y = 24 + fila * i + (fila - 4 if movil else fila / 2)
+        ty = y - 32 if movil else y + 5
+        tx = 32 if movil else 24
+        paso = (x1 - x0) / (total - 1)
+        xs = [x0 + paso * k for k in range(total)]
+        xf = xs[hechas - 1]
+        dur = POR_FASE * max(hechas - 1, 1)
+        ini = INICIO + ESCALON * i
+        partes.append(f'<text x="{tx}" y="{ty}" class="m" font-size="{fs}" letter-spacing="0.8" fill="{t["tinta"]}">{nombre}</text>')
+        partes.append(f'<text x="{W - 24}" y="{ty if movil else y + 5}" text-anchor="end" class="m" font-size="{fs}" letter-spacing="0.8" fill="{t["tinta2"]}">{hechas} / {total}</text>')
+        partes.append(f'<path d="M{x0} {y}H{x1}" stroke="{t["filete"]}" stroke-width="1.5" stroke-dasharray="4 5"/>')
+        if hechas > 1:
+            partes.append(f'<path class="canal" style="animation-duration:{dur}s;animation-delay:{ini}s" d="M{x0} {y}H{xf}" pathLength="1" stroke-dasharray="1" stroke="{t["celeste"]}" stroke-width="2.5"/>')
+        for k, x in enumerate(xs):
+            if k < hechas:
+                retraso = ini + (dur * k / (hechas - 1) if hechas > 1 else 0)
+                partes.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{t["superficie"]}" stroke="{t["hondo"]}" stroke-width="2"/>')
+                partes.append(f'<circle class="baliza" style="animation-delay:{retraso:.2f}s" cx="{x}" cy="{y}" r="{r}" fill="{t["hondo"]}"/>')
+            else:
+                partes.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{t["superficie"]}" stroke="{t["tinta2"]}" stroke-opacity="0.45" stroke-width="2"/>')
+        # el barco, visto de lado, navega sobre el canal y se para encima de la última baliza hecha
+        e = 1.3 if movil else 1
+        claves.append(f'@keyframes rumbo{i}{{from{{transform:translateX({(x0 - xf) / e:.1f}px)}}to{{transform:translateX(0)}}}}')
+        partes.append(f'<g transform="translate({xf} {y - r - 3}) scale({e})"><g class="barco" style="animation-name:rumbo{i};'
+                      f'animation-duration:{dur if hechas > 1 else 0.01}s;animation-delay:{ini}s">'
+                      f'<path d="M-4 -7H4L6 -3H-6Z" fill="{t["superficie"]}" stroke="{t["tinta"]}" stroke-width="1.2" stroke-linejoin="round"/>'
+                      f'<path d="M-13 -3H14L9 3H-9Z" fill="{t["celeste"]}" stroke="{t["tinta"]}" stroke-width="1.2" stroke-linejoin="round"/></g></g>')
+    anim = ('<style>' + ''.join(claves) +
+            '@keyframes canal{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}'
+            '@keyframes baliza{from{opacity:0}to{opacity:1}}'
+            '.canal{animation:canal linear both}'
+            '.barco{animation-timing-function:linear;animation-fill-mode:both}'
+            '.baliza{animation:baliza .3s ease-out both}'
+            '@media (prefers-reduced-motion:reduce){.canal,.barco,.baliza{animation:none}}'
+            '</style>')
+    nombres = ', '.join(f'{n.title()} {h} of {f} phases' for n, h, f in PROXIMOS)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="Coming soon: {nombres}">
+{css}
+{anim}
+<rect width="{W}" height="{H}" fill="{t['papel']}"/>
+{reticula(t, W, H)}
+{''.join(partes)}
+</svg>
+'''
+
+
 def iconos(portal):
     for nombre, origen in ICONOS.items():
         svg = (portal / f'src/assets/iconos/{origen}.svg').read_text()
@@ -382,6 +479,8 @@ def main():
             (SALIDA / f'{slug}-{tema}.svg').write_text(boton(t, fuentes, texto, principal))
         (SALIDA / f'stack-{tema}.svg').write_text(stack(t, fuentes, False))
         (SALIDA / f'stack-mobile-{tema}.svg').write_text(stack(t, fuentes, True))
+        (SALIDA / f'coming-soon-{tema}.svg').write_text(balizas(t, fuentes, False))
+        (SALIDA / f'coming-soon-mobile-{tema}.svg').write_text(balizas(t, fuentes, True))
         for n, (slug, titulo, pista) in enumerate(SECCIONES, 1):
             (SALIDA / f'section-{slug}-{tema}.svg').write_text(cabecera(t, fuentes, n, titulo, pista, False))
             (SALIDA / f'section-{slug}-mobile-{tema}.svg').write_text(cabecera(t, fuentes, n, titulo, pista, True))

@@ -37,18 +37,23 @@ segundos, no se trabaja en él.
 
 Aquí **sí se permite movimiento propio** (en la base del Portal, regla 9, no), con estas condiciones:
 
-1. **Como mucho dos piezas animadas** en todo el README. Hoy hay una: la deriva de las isobatas del banner.
-2. **Lento y suave:** ciclos de 15 s o más, ida y vuelta con aceleración suave; nada de parpadeos, saltos, giros
-   ni texto que aparezca letra a letra.
-3. **Solo en lo decorativo.** El texto, el logo y los datos no se mueven, y ninguna información aparece solo
-   durante la animación.
+1. **Pocas piezas:** como mucho una animación continua (que se repite) y dos que se reproducen **una sola vez** al
+   cargar y se quedan quietas.
+2. **Lento y suave:** las continuas, con ciclos de 15 s o más, ida y vuelta con aceleración suave; las de una vez,
+   en pocos segundos y con la curva de la marca. Nada de parpadeos, saltos, giros ni texto que aparezca letra a letra.
+3. **Solo en lo decorativo o en lo que cuenta algo verdadero** (un rumbo, un avance real). El texto, el logo y los
+   datos no se mueven, y ninguna información aparece solo durante la animación.
 4. **Reducir movimiento:** cada SVG animado lleva `@media (prefers-reduced-motion: reduce)` y se queda quieto.
-5. **Cualquier fotograma es una imagen completa**, también el estado sin animación.
+5. **El reposo es la imagen final:** sin animación (o con reducir movimiento) se ve el estado final completo.
 6. **Solo CSS dentro del SVG** (sin JavaScript, que GitHub no ejecuta), y sin aumentar de forma notable el peso
    del archivo.
+7. **Nuestro idioma, no el de las plantillas:** nada de los efectos de los generadores de perfiles (texto
+   tecleado, serpiente de contribuciones, olas o degradados). Cada movimiento se traduce a la carta náutica.
 
 ### Piezas animadas
 
 | Pieza | Qué se mueve | Cómo |
 | --- | --- | --- |
-| Banner (escritorio y móvil, claro y oscuro) | Isobatas del bloque celeste | Dos capas en sentidos opuestos, desplazamiento de ±36 × ±10 unidades, 18 s y 26 s, ida y vuelta |
+| Banner (escritorio y móvil, claro y oscuro) | Isobatas del bloque celeste (continua) | Dos capas en sentidos opuestos, desplazamiento de ±36 × ±10 unidades, 18 s y 26 s, ida y vuelta |
+| Banner | La derrota (una vez) | Línea discontinua de A Coruña a galivelop.com, con hitos en cada cambio de rumbo; se traza en 3,6 s y aparece el rombo de llegada |
+| «Coming soon» (`coming-soon-*.svg`) | Las balizas (una vez) | Un canal por proyecto con una baliza por fase; el barco avanza hasta la última fase hecha (0,5 s por fase) y rellena las balizas que pasa |
