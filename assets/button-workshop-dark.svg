@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" role="img" aria-label="The Workshop">
+<style>
+@font-face{font-family:GVT;src:url(data:font/woff2;base64,d09GMgABAAAAAARMABAAAAAAB7QAAAPxAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgWAcKgZgP1NUQVQqAGQRCAqGSIUwATYCJAMsCxgABCAFVgcgDAcb7gVRlC7KVoCPxHTji7zylFVGEkYSVukInvZ79nN273uOmEZxj2KS8AgNkkcafPNQLFtWSbbDt6t/1WhF8qRqTvvFo/THvdPG0r6FXTQWaBZnkb3G3DS2rUGBdQkG9Ie2FmDb8yjSSCRzY3EpDQVp7XUF1AsFuoAkCZVQ1xICbeNNk1as2rBDz5P7Lp7WUwV/jrYTh86f1uTiqCT+0JTs5XLR/Q+pQfmp/IYpL9+AHK/+0phcjc1LHXbIxDV1TS1tIVotGclvRYWGUEmGt41l1Tuqmmgyc3Afm1/lyXm0GrX+1Us8lGdJH5icvgDF8AeuObOFT4y2u/Hy/120Z6UvEVC9rC/BaA0hNAX6CwyXrhw5ejEgCYhWHg0SMvrLAv1VtqC33jJGW2mN9bbYYXcpVmSzbd8tP5QPynvlnfJmeaO8JoA4RCl6IXQwZyC6+J24AEiFV3BqosZOzu3SM3FyMjKwMlhSOOnymEAXZiDQMRgIdESGHHoiLUGv9vam8/NjiB7nBbrDIbW4J46XUL2oVLo6zAPDilF3FPWsexQj2TLcc/SBtvZOOFeKeYzcp2vCzMVnjpaWQKRb6TEqLtpttO7wCIbGp9wD6AND5MiaSqbBnhaiQ9G9NF7SUK3gKG7pieNHrESI+gipAVSYVgOjBa/cOFwsMoJZeGCYL1Q8zD0X0uXRQkygnUOXyxAQQBcUJG2ZTe+bS5vt7QlIxtlvMg5D3oTgGW+AKYeMPo3CKwvvPu2ui7DBJfIpKpG5Vdm88BCL2jB5szDyYwf4tM/1yjRyDsXDr9/Dr6EE5Gxl6vpmYYp4BicitBbyCo4nni9MXz8YbhCRZOR/K/8Tawiovj7K3lL/WtV/eDmwKmhBt6sTpEM4eAT2Afra5K0fzz+/pZ+lpKFSDnPyk7F/5FpCUCQUzofk2HQ7Sq57s3YoOCuyJoh+kpaCsqHs99vpczUzQzknuSOuWl+QDaCzMra4NDTItNCCrWAbbRFZO/52iWDupEDlJjgE+HUJpfbD49Y1J/PT5DMBqELhJ7waaoat2I01dA073G3SbcxkrfxLBSO5M0JV2+BQoNcUJJ/PzoCi5v/lzfdvvsrrgK0mbkxQ3BUZViMPZyz7ZC6TCAa20i6B8s543uQeel2tdgfl8Uhw/ROB5PbzQ9/9uqfXgr+bufEFfP3e8vXw7eqlL3TLL7Xm+jbUJRB8n67auxEs3SkCw+rUDtmV/rEr3x/kB7lH1udjsvkaas+bm0N3B97UeI1kx6oKI9i8bKosqpakJ7pY0NXzx7X0NdQ2hxxxyUn7nLfbIccccdRFK1110Xn7LHPGSQdloLw0GerfiXL3ZXUPAAA=) format('woff2')}
+.t{font-family:GVT,'Big Shoulders Display','Arial Narrow',sans-serif;font-weight:800}
+.s{font-family:GVS,Literata,Georgia,serif}
+.m{font-family:GVM,'JetBrains Mono',ui-monospace,monospace;font-weight:500}
+</style>
+<path d="M0.5 0.5H245.5L259.5 14.5V55.5H0.5Z" fill="#111f29" stroke="#2b3d49" stroke-width="1"/>
+<text x="130.0" y="37" text-anchor="middle" class="t" font-size="24" letter-spacing="1.5" fill="#e6eef3">THE WORKSHOP →</text>
+</svg>

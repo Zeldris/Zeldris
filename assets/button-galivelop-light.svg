@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" role="img" aria-label="Galivelop.Com">
+<style>
+@font-face{font-family:GVT;src:url(data:font/woff2;base64,d09GMgABAAAAAAR0ABAAAAAACDwAAAQYAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbghgcKgZgP1NUQVQqAHwRCAqGeIVNATYCJAM0CxwABCAFVgcgDAcbXQZRVE7uAfw8TGHMabxyRRxRF+U4s8jWhUx28BHPv/vEUzw8rf3v3JnZfYKZZLOmoZlEolokEvKPiIVI9KyaYIZ++3ncwVOJdQTayKyor+3XjOYt2qjqfwDYghUhMXE5ffp7HIv/fCcS4l4Wja1zg4TdYxwF9B9tHkvjxdPyxLIAuO1YZ74iNfaEUjcmMBiQhNAVAn2zrZQ2PXrxAaw6xpvqg1UK1BWBOKpmrA8kEQhF0hW6kisK7nior4U6nNqRBqdGhLrrVKFauOKzqNQJLK8mlR2icED9Gp3/7T5JFgparaJrsEYIg+e8uEUHNLqynoYzPRcN3qfIGoG+uea/G3BLs5lf8vw8XUMzugzgdnuY9ND89AxSD0fadvINAE/BdPs6Sf9ZoL82vURAGWjXAWC6zmr9cowWmCyd0tA0xQCSgOjl6SAhY7QsMFpxCDDWcFlruqXWu++hx5566Q22Qoa+8PpT1E9+KVKoQL48ObKlFeDAEHXFMIQhYCKG4i+xslihN4nsTLxi3XbxefoiLtqEJq1iSJyyYaxoOVKGo+Raq/PeAisITmJpsZjyaf/o79i2gw4UO+0KaSG9m/a0tTnzPcHNUk/r/pwSdjHBjiGTslkNaMjU2i7MXu+1Wv3oUKd9Fhbv903fRmJMe9sH8DFWtZcBMamoSHEc/TIa2ZCWMrScNWkF5xVob3e8M8j6tO5nSrgIbP8+G0bN6hjCJIkTswVCdXMoIilrxkqR4kDBksIYsI3ZdCeoDkrt1+91vOvvsvZxO6Ku/ElQuy4uGpVhPNYzGb3YJxidUlxZlhiFl0IWYzEoialrSuLlV6+3b0AmcKnAxWyyUbh+a5qQBFq0OnCLy1a8LCUasER3LDvNCvhOXjDrBA08w54+D8adoTLsGoEdUAn3ehUZ+tS9ICGKLD3odgieCjt5IP3yjfIDuDG+1OCLxfhgxY0b9y8d3AV2eT/F5J8BYjEBaUiWJY1gRWAkIoSCRWccFWmttW/k7J4RW61w4el1o/3mF4hQD/2WXbotRKrHOYTMu0G9quQoVIbpwo4e2IHpodLkyKrq+EiiFOqjjh70H+oSZfFRVS230glkiJZ7aCkb4m03brRtOINLPXzZ+Te2jynH1aSEiwqgcjCUNfKpETXyW5fk7w4cPoI5Y00a139HAUwy7ncoUceVzfsvb9pipXhXAt7/u7yEB6e/CSTnn2+Z78atvvG7izrP4HXO/ecA8Pbx3RAT69BWt7sA0Eog+Kk9zX4NyEQJAVmHSJXYbA625Vt2pgWa/8XOSLQvDepLys/OrNVe5rPJ8cbuSEFgiDUjdUDzsoWyKD3JUGhGMNjQL9cz0kS7qNFgRhfPmDQ1WjRoMvWQJVPGePcY0KUKATWp+Uz63ahuLzcBAAAA) format('woff2')}
+.t{font-family:GVT,'Big Shoulders Display','Arial Narrow',sans-serif;font-weight:800}
+.s{font-family:GVS,Literata,Georgia,serif}
+.m{font-family:GVM,'JetBrains Mono',ui-monospace,monospace;font-weight:500}
+</style>
+<path d="M0.5 0.5H245.5L259.5 14.5V55.5H0.5Z" fill="#0072a8" stroke="#0072a8" stroke-width="1"/>
+<text x="130.0" y="37" text-anchor="middle" class="t" font-size="24" letter-spacing="1.5" fill="#ffffff">GALIVELOP.COM →</text>
+</svg>

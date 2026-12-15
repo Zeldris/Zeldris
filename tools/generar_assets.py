@@ -92,17 +92,18 @@ def isobatas(portal: Path) -> str:
 
 # ---------------------------------------------------------------- banner
 
-B_ANTE = 'FOUNDER OF GALIVELOP · SOFTWARE ARCHITECT'
-B_NOMBRE = 'ÁLVARO GARCÍA GRAÑA'
-B_LEMA = 'Local-first, deterministic, auditable software.'
-B_DATOS = ['A CORUÑA · GALICIA', '43°22′N 8°24′W', 'GALICIA + DEVELOP']
+B_ANTE = 'AI · BRANDING · CUSTOM DEVELOPMENT'
+B_NOMBRE = 'GALIVELOP'
+B_LEMA = 'Software, brands and AI for businesses, from Galicia.'
+B_DATOS = ['GALIVELOP.COM', 'A CORUÑA · GALICIA', 'BY ÁLVARO GARCÍA GRAÑA']
+B_ARIA = 'Galivelop: AI, branding and custom development. Software, brands and AI for businesses, from Galicia'
 
 
 def banner(t, portal, fuentes):
     W, H, BX = 1000, 260, 680
     css = estilo(fuentes, {'T': B_NOMBRE, 'S': B_LEMA, 'M': B_ANTE + ''.join(B_DATOS)})
     marco = chaflan(0.5, 0.5, W - 1, H - 1, 28)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="Álvaro García Graña, founder of Galivelop: local-first, deterministic, auditable software">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{B_ARIA}">
 {css}
 <defs><clipPath id="marco"><path d="{marco}"/></clipPath></defs>
 <g clip-path="url(#marco)">
@@ -115,8 +116,8 @@ def banner(t, portal, fuentes):
 <g transform="translate(48 44) scale(0.375)">{LOGO}</g>
 <text x="108" y="70" class="m" font-size="13" letter-spacing="1" fill="{t['tinta2']}">{B_ANTE}</text>
 <rect x="108" y="84" width="36" height="2" fill="{t['alga']}"/>
-<text x="46" y="166" class="t" font-size="66" letter-spacing="0.5" fill="{t['tinta']}">{B_NOMBRE}</text>
-<text x="48" y="212" class="s" font-size="22" fill="{t['tinta2']}">{B_LEMA}</text>
+<text x="46" y="182" class="t" font-size="92" letter-spacing="2" fill="{t['tinta']}">{B_NOMBRE}</text>
+<text x="48" y="226" class="s" font-size="22" fill="{t['tinta2']}">{B_LEMA}</text>
 <g class="m" font-size="13" letter-spacing="1" fill="#ffffff">
 <text x="{BX + 32}" y="56">{B_DATOS[0]}</text>
 <text x="{BX + 32}" y="78" fill-opacity="0.8">{B_DATOS[1]}</text>
@@ -170,34 +171,32 @@ def diagrama(t, fuentes):
 # En el móvil el README mide ~360 px: las versiones de 1000 px se quedan en un tercio y los datos en mono
 # serían ilegibles. Estas miden 600 px de ancho (escala ~0,6) y apilan el contenido.
 
-B_LEMA_MOVIL = ['Local-first, deterministic,', 'auditable software.']
+B_LEMA_MOVIL = ['Software, brands and AI', 'for businesses, from Galicia.']
 
 
 def banner_movil(t, portal, fuentes):
-    W, H, BY = 600, 412, 292
+    W, H, BY = 600, 340, 268
     css = estilo(fuentes, {'T': B_NOMBRE, 'S': ''.join(B_LEMA_MOVIL), 'M': B_ANTE + ''.join(B_DATOS)})
     marco = chaflan(0.5, 0.5, W - 1, H - 1, 28)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="Álvaro García Graña, founder of Galivelop: local-first, deterministic, auditable software">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{B_ARIA}">
 {css}
 <defs><clipPath id="marco"><path d="{marco}"/></clipPath></defs>
 <g clip-path="url(#marco)">
 <rect width="{W}" height="{H}" fill="{t['papel']}"/>
 {reticula(t, W, BY)}
 <rect y="{BY}" width="{W}" height="{H - BY}" fill="{t['hondo']}"/>
-<svg x="0" y="{BY}" width="{W}" height="{H - BY}" viewBox="1300 400 1000 200" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#fff" stroke-linecap="round">{isobatas(portal)}</g></svg>
+<svg x="0" y="{BY}" width="{W}" height="{H - BY}" viewBox="1300 400 1000 120" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#fff" stroke-linecap="round">{isobatas(portal)}</g></svg>
 </g>
 <path d="{marco}" fill="none" stroke="{t['filete']}" stroke-width="1"/>
 <g transform="translate(32 32) scale(0.5)">{LOGO}</g>
-<text x="112" y="62" class="m" font-size="15" letter-spacing="0.6" fill="{t['tinta2']}">{B_ANTE.split(' · ')[0]}</text>
-<text x="112" y="86" class="m" font-size="15" letter-spacing="0.6" fill="{t['tinta2']}">{B_ANTE.split(' · ')[1]}</text>
-<rect x="112" y="100" width="36" height="2" fill="{t['alga']}"/>
-<text x="30" y="186" class="t" font-size="60" letter-spacing="0.4" fill="{t['tinta']}">{B_NOMBRE}</text>
-<text x="32" y="230" class="s" font-size="26" fill="{t['tinta2']}">{B_LEMA_MOVIL[0]}</text>
-<text x="32" y="264" class="s" font-size="26" fill="{t['tinta2']}">{B_LEMA_MOVIL[1]}</text>
+<text x="112" y="74" class="m" font-size="16" letter-spacing="0.6" fill="{t['tinta2']}">{B_ANTE}</text>
+<rect x="112" y="90" width="36" height="2" fill="{t['alga']}"/>
+<text x="28" y="178" class="t" font-size="88" letter-spacing="2" fill="{t['tinta']}">{B_NOMBRE}</text>
+<text x="32" y="216" class="s" font-size="25" fill="{t['tinta2']}">{B_LEMA_MOVIL[0]}</text>
+<text x="32" y="248" class="s" font-size="25" fill="{t['tinta2']}">{B_LEMA_MOVIL[1]}</text>
 <g class="m" font-size="17" letter-spacing="0.8" fill="#ffffff">
-<text x="32" y="{BY + 42}">{B_DATOS[0]}</text>
-<text x="32" y="{BY + 68}" fill-opacity="0.8">{B_DATOS[1]}</text>
-<text x="{W - 32}" y="{H - 24}" text-anchor="end" fill-opacity="0.8">{B_DATOS[2]}</text>
+<text x="32" y="{BY + 44}">{B_DATOS[0]}</text>
+<text x="{W - 32}" y="{BY + 44}" text-anchor="end" fill-opacity="0.8">{B_DATOS[1]}</text>
 </g>
 </svg>
 '''
@@ -246,16 +245,66 @@ ICONOS = {  # nombre en assets: icono de src/assets/iconos/ del portal
 # ---------------------------------------------------------------- cabeceras de sección
 
 SECCIONES = [  # slug, título, pista
-    ('what-i-do', 'What I do', 'five areas of work · local AI'),
-    ('featured-projects', 'Projects', 'games · apps · services · tools · components'),
-    ('products', 'Products', 'Developer · Evaluator'),
-    ('downloads', 'Downloads', 'installers · Linux · Windows'),
-    ('coming-soon', 'Coming soon', 'four projects under way'),
-    ('things-i-code-with', 'Things I code with', 'TypeScript · Java · Python · Rust'),
-    ('experience', 'Experience', 'full-stack since 2017'),
-    ('my-work-philosophy', 'My Work Philosophy', 'if it isn’t pushed, it doesn’t exist'),
-    ('lets-work-together', 'Let’s work together', 'join · propose · contact'),
+    ('galivelop', 'Galivelop', 'services · products · galivelop.com'),
+    ('workshop', 'The workshop', 'projects · downloads · coming soon'),
+    ('about-me', 'About me', 'experience · stack · philosophy'),
+    ('contact', 'Contact', 'reply within 5 working days'),
 ]
+
+
+# ---------------------------------------------------------------- botones de la cabecera
+
+BOTONES = [  # slug, texto, principal
+    ('button-galivelop', 'GALIVELOP.COM', True),
+    ('button-workshop', 'THE WORKSHOP', False),
+]
+
+
+def boton(t, fuentes, texto, principal):
+    """Botón con chaflán: el principal en hondo, el secundario con filete."""
+    W, H = 260, 56
+    css = estilo(fuentes, {'T': texto + '→'})
+    marco = chaflan(0.5, 0.5, W - 1, H - 1, 14)
+    fondo, borde, tinta = ((t['hondo'], t['hondo'], '#ffffff') if principal
+                           else (t['superficie'], t['filete'], t['tinta']))
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{texto.title()}">
+{css}
+<path d="{marco}" fill="{fondo}" stroke="{borde}" stroke-width="1"/>
+<text x="{W / 2}" y="37" text-anchor="middle" class="t" font-size="24" letter-spacing="1.5" fill="{tinta}">{texto} →</text>
+</svg>
+'''
+
+
+# ---------------------------------------------------------------- tira del stack
+
+STACK = [  # tecnología, grupo (color de la marca)
+    ('TYPESCRIPT', 'hondo'), ('REACT', 'hondo'), ('NODE · FASTIFY', 'hondo'), ('JAVA · SPRING BOOT', 'hondo'),
+    ('PYTHON', 'alga'), ('RUST · TAURI', 'alga'), ('POSTGRESQL', 'tinta2'), ('SQLITE', 'tinta2'),
+    ('OLLAMA', 'alga'), ('CLAUDE CODE', 'alga'),
+]
+
+
+def stack(t, fuentes, movil):
+    cols = 2 if movil else 5
+    W, gap, h, pad = (600, 16, 64, 24) if movil else (1000, 16, 56, 24)
+    fs, ls = (20, 0.8) if movil else (14, 0.3)
+    w = (W - 2 * pad - (cols - 1) * gap) / cols
+    filas = (len(STACK) + cols - 1) // cols
+    H = 2 * pad + filas * h + (filas - 1) * gap
+    css = estilo(fuentes, {'M': ''.join(n for n, _ in STACK)})
+    partes = []
+    for i, (nombre, cat) in enumerate(STACK):
+        x, y = pad + (i % cols) * (w + gap), pad + (i // cols) * (h + gap)
+        partes.append(f'<path d="{chaflan(x + .5, y + .5, w, h, 10)}" fill="{t["superficie"]}" stroke="{t["filete"]}"/>')
+        partes.append(f'<rect x="{x + .5}" y="{y + .5}" width="4" height="{h}" fill="{t[cat]}"/>')
+        partes.append(f'<text x="{x + w / 2 + 2}" y="{y + h / 2 + fs * 0.36}" text-anchor="middle" class="m" font-size="{fs}" letter-spacing="{ls}" fill="{t["tinta"]}">{nombre}</text>')
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H:.0f}" role="img" aria-label="Day-to-day stack: {', '.join(n.title() for n, _ in STACK)}">
+{css}
+<rect width="{W}" height="{H:.0f}" fill="{t['papel']}"/>
+{reticula(t, W, int(H))}
+{''.join(partes)}
+</svg>
+'''
 
 
 def cabecera(t, fuentes, n, titulo, pista, movil):
@@ -308,6 +357,10 @@ def main():
         (SALIDA / f'approach-{tema}.svg').write_text(diagrama(t, fuentes))
         (SALIDA / f'banner-mobile-{tema}.svg').write_text(banner_movil(t, portal, fuentes))
         (SALIDA / f'approach-mobile-{tema}.svg').write_text(diagrama_movil(t, fuentes))
+        for slug, texto, principal in BOTONES:
+            (SALIDA / f'{slug}-{tema}.svg').write_text(boton(t, fuentes, texto, principal))
+        (SALIDA / f'stack-{tema}.svg').write_text(stack(t, fuentes, False))
+        (SALIDA / f'stack-mobile-{tema}.svg').write_text(stack(t, fuentes, True))
         for n, (slug, titulo, pista) in enumerate(SECCIONES, 1):
             (SALIDA / f'section-{slug}-{tema}.svg').write_text(cabecera(t, fuentes, n, titulo, pista, False))
             (SALIDA / f'section-{slug}-mobile-{tema}.svg').write_text(cabecera(t, fuentes, n, titulo, pista, True))
