@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://galivelop.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-galivelop-dark.svg"><img src="assets/button-galivelop-light.svg" width="220" alt="galivelop.com"></picture></a>
   &nbsp;
-  <a href="#workshop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-workshop-dark.svg"><img src="assets/button-workshop-light.svg" width="220" alt="The workshop"></picture></a>
+  <a href="https://galivelop.com/workshop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-workshop-dark.svg"><img src="assets/button-workshop-light.svg" width="220" alt="The workshop"></picture></a>
 </p>
 
 <p align="center">
