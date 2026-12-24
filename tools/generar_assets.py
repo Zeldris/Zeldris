@@ -425,9 +425,7 @@ def cabecera(t, fuentes, n, titulo, pista, movil):
 PROXIMOS = [  # nombre, fases hechas, fases
     ('GALIVELOP FORGE', 1, 8),
     ('GALIVELOP WATCH', 1, 7),
-    ('GALIVELOP ADE', 1, 6),
-    ('GALIVELOP MARKETPLACE', 3, 7),
-    ('GALIVELOP SHARE DEALER', 4, 10),
+    ('GALIVELOP ADE', 2, 6),
 ]
 POR_FASE, INICIO, ESCALON = 0.5, 0.6, 0.15  # segundos
 
@@ -437,7 +435,7 @@ def balizas(t, fuentes, movil):
         W, fila, x0, x1, fs, r = 600, 84, 40, 560, 18, 8
     else:
         W, fila, x0, x1, fs, r = 1000, 52, 320, 880, 14, 6
-    H = 24 + fila * len(PROXIMOS) + 8
+    H = 24 + fila * len(PROXIMOS) + (20 if movil else 8)  # sitio para el aro de la última baliza
     textos = ''.join(n for n, *_ in PROXIMOS) + '0123456789/ ' + 'PHASES'
     css = estilo(fuentes, {'M': textos})
     claves, partes = [], []

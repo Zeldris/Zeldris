@@ -43,12 +43,21 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top"><b>01 · No commitment.</b><br>Tell us what you need and we’ll tell you how we’d do it.</td>
+    <td width="50%" valign="top"><b>01 · The first conversation comes with no commitment.</b><br>Tell us what you need and we’ll tell you how we’d do it.</td>
     <td width="50%" valign="top"><b>02 · A reply within 5 working days.</b><br>Every message gets an answer by email.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><b>03 · No published prices.</b><br>Every project is different: we talk about price with the project in front of us.</td>
-    <td width="50%" valign="top"><b>04 · Training and support.</b><br>We teach you to use what we build and help you improve the way you work.</td>
+    <td width="50%" valign="top"><b>04 · Training and support.</b><br>With any service, we teach you to use what we build and help you improve the way you work.</td>
+  </tr>
+</table>
+
+**Who we work with**, and the tools we use with each one.
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b><a href="https://orienteed.com/">Orienteed</a></b><br><sub>Galivelop Workflow · Terminal · Share Dealer</sub></td>
+    <td width="50%" valign="top"><b><a href="https://voapsicologia.es/">VOA Psicología</a></b><br><sub>Galivelop Workflow · Image Generator</sub></td>
   </tr>
 </table>
 
@@ -108,7 +117,7 @@ Galivelop is also an **open workshop**, where people build, research and learn t
   <tr>
     <td>
       <a href="https://www.toveriai.com"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/toveriai/portada-mini.webp" width="128" alt=""></a>
-      <strong><a href="https://www.toveriai.com">toVeriAI</a></strong> · 🟢 Live<br>
+      <strong><a href="https://www.toveriai.com">toVeriAI</a></strong> · 🟢 Stable · live<br>
       <sub><b>App · AI news verification</b></sub><br>
       <em>Truth isn’t binary: a 0–100 score that explains how far you can trust a news story, and what is wrong and where.</em><br>
       <sub><a href="https://www.toveriai.com">toveriai.com</a> · <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/toveriai">Project page</a></sub>
@@ -117,16 +126,16 @@ Galivelop is also an **open workshop**, where people build, research and learn t
   <tr>
     <td>
       <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-terminal/portada-mini.webp" width="128" alt=""></a>
-      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal">Galivelop Terminal</a></strong> · 🟡 v1.2.5<br>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal">Galivelop Terminal</a></strong> · 🟢 Stable · v1.6.0<br>
       <sub><b>Tool · Mod, installer and themes for Claude Code</b></sub><br>
-      <em>Your terminal, at a glance: project, branch, model, context left, subagents and CI, in view inside Claude Code.</em><br>
+      <em>Your terminal, at a glance: project, branch, model, context left, subagents, CI and, on Linux, how the machine is doing, in view inside Claude Code.</em><br>
       <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal">Project page</a> · <a href="https://github.com/Zeldris/galivelop-terminal">Code</a> · <a href="#downloads"><b>⬇️ Download</b></a></sub>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><strong>See the other seven projects</strong></summary>
+<summary><strong>See the other nine projects</strong></summary>
 <br>
 
 Every project as it stands today, grouped by type as on the portal’s [projects page](https://zeldris.github.io/Portal-Galivelop/en/proyectos): what it is, how it is built, where it is at and what comes next.
@@ -162,11 +171,11 @@ Every project as it stands today, grouped by type as on the portal’s [projects
   <tr>
     <td>
       <a href="https://github.com/Zeldris/galivelop-image-generator"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-image-generator/portada-mini.webp" width="128" alt=""></a>
-      <strong><a href="https://github.com/Zeldris/galivelop-image-generator">Galivelop IG</a></strong> · 🟡 v0.11.1 · next: installer<br>
+      <strong><a href="https://github.com/Zeldris/galivelop-image-generator">Galivelop IG</a></strong> · 🟡 v0.15.0 · next: the graphical installer<br>
       <sub><b>Local image-generation service</b> · Areas: Local, responsible AI · From prototype to product</sub><br>
-      <em>Ask, try, choose.</em> A local AI image-generation service, one per machine and shared by every workshop project: it takes requests, generates attempts, lets you choose one and delivers it with its manifest. Nothing leaves the machine. Each project describes its brand as a data sheet; in brand mode the service builds and checks the request from it and warns if it breaks the vetoes. Runs on stable-diffusion.cpp with the Steam Deck as its reference machine. 1,951 automated tests, 8 pilot rounds, 7 projects with a brand bible, 9 of 13 phases done.<br>
+      <em>Ask, try, choose.</em> A local AI image-generation service, one per machine and shared by every workshop project: it takes requests, generates attempts, lets you choose one and delivers it with its manifest. Nothing leaves the machine. Each project describes its brand as a data sheet; in brand mode the service builds and checks the request from it and warns if it breaks the vetoes. Runs on stable-diffusion.cpp with the Steam Deck as its reference machine. 2,297 automated tests, 8 pilot rounds, 7 projects with a brand bible, 13 of 17 phases done.<br>
       <sub>Python · stable-diffusion.cpp · FLUX.2 · Vulkan · CLI</sub><br>
-      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-image-generator">Project page</a> · <a href="https://github.com/Zeldris/galivelop-image-generator">Code</a> · <a href="https://github.com/Zeldris/galivelop-image-generator/releases/tag/v0.11.1">v0.11.1</a></sub>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-image-generator">Project page</a> · <a href="https://github.com/Zeldris/galivelop-image-generator">Code</a> · <a href="https://github.com/Zeldris/galivelop-image-generator/releases/tag/v0.15.0">v0.15.0</a></sub>
     </td>
   </tr>
 </table>
@@ -179,9 +188,29 @@ Every project as it stands today, grouped by type as on the portal’s [projects
       <a href="https://github.com/Zeldris/Galivelop-workflow"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-workflow/portada-mini.webp" width="128" alt=""></a>
       <strong><a href="https://github.com/Zeldris/Galivelop-workflow">Galivelop-workflow</a></strong> · 🟡 v0.11.0 · next: 1.0, the base version<br>
       <sub><b>Tool · Workflow for AI coding agents</b> · Areas: A method for working with AI</sub><br>
-      <em>If it isn’t pushed, it doesn’t exist: the way we work with AI, packaged for any project.</em> An open-source workflow for AI coding agents (Claude Code first, also installs for opencode and Codex): lossless hand-offs between sessions, the right skill and model picked before starting, mandatory review before publishing, and fewer tokens without losing quality. Configurable languages, install profiles per person and per role, and interface tests with screenshots and accessibility checks. 14 skills of its own plus 15 by Matt Pocock, 4,189 automated tests, 11 build phases and 4 pilot projects.<br>
+      <em>If it isn’t pushed, it doesn’t exist: the way we work with AI, packaged for any project.</em> An open-source workflow for AI coding agents (Claude Code first, also installs for opencode and Codex): lossless hand-offs between sessions, the right skill and model picked before starting, mandatory review before publishing, and fewer tokens without losing quality. Configurable languages, install profiles per person and per role, and interface tests with screenshots and accessibility checks. 14 skills of its own plus 15 by Matt Pocock, 4,476 automated tests, 11 build phases and 4 pilot projects.<br>
       <sub>Bash · Python · Git Hooks · Agent Skills · AGENTS.md</sub><br>
       <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-workflow">Project page</a> · <a href="https://github.com/Zeldris/Galivelop-workflow">Code</a> · <a href="https://github.com/Zeldris/Galivelop-workflow/releases/tag/v0.11.0">v0.11.0</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-shared-dealer"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-shared-dealer/portada-mini.webp" width="128" alt=""></a>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-shared-dealer">Galivelop Share Dealer</a></strong> · 🟡 v0.6.0 · next: more channels<br>
+      <sub><b>Coordination between repositories, with a CLI and a desktop app</b> · Areas: A method for working with AI</sub><br>
+      <em>One repo asks, another answers, and nothing gets lost.</em> The shared mailbox of your repositories: when one needs something from another, it asks here. The message is kept in a separate, private git repository, reaches the target when its agent starts a session and is tracked until it is closed, with the person deciding what matters. It is a command (<code>gvsd</code>), some skills for the agents and a desktop app. 4 channels, 6 request types, 6 of 10 phases done.<br>
+      <sub>Python · Rust · Freya · Git · CLI</sub><br>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-shared-dealer">Project page</a> · <a href="https://github.com/Zeldris/galivelop-shared-dealer">Code</a> · <a href="https://github.com/Zeldris/galivelop-shared-dealer/releases/tag/v0.6.0">v0.6.0</a> · <a href="#downloads"><b>⬇️ Download</b></a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-marketplace"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-marketplace/portada-mini.webp" width="128" alt=""></a>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-marketplace">Galivelop Marketplace</a></strong> · 🟡 v0.2.0 · next: the desktop app<br>
+      <sub><b>Download catalogue, with a website and a command-line client</b> · Areas: From prototype to product</sub><br>
+      <em>The Galivelop products, to download from a single place.</em> A website that gathers the installers of every project that publishes them, with their version, size and checksum when there is one; each download comes from the product’s own releases. For the terminal there is also a client (<code>gvmarket</code>) that installs, updates and removes, and that for now has to be built from the code. 4 products in the catalogue, 3 languages, 4 of 7 phases done.<br>
+      <sub>TypeScript · React · Vite · Node.js · GitHub Pages</sub><br>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-marketplace">Project page</a> · <a href="https://zeldris.github.io/galivelop-marketplace/"><b>Open the catalogue</b></a> · <a href="https://github.com/Zeldris/galivelop-marketplace">Code</a></sub>
     </td>
   </tr>
 </table>
@@ -194,7 +223,7 @@ Every project as it stands today, grouped by type as on the portal’s [projects
       <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-artifacts"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-artifacts/portada-mini.webp" width="128" alt=""></a>
       <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-artifacts">Galivelop Artifacts</a></strong> · 🟡 v0.1.0 · next: bringing it to the projects that use it<br>
       <sub><b>Shared format and validator for files passed between projects</b> · Areas: A method for working with AI</sub><br>
-      <em>A shared format and a validator for the files the workshop’s projects pass to each other.</em> Several projects pass JSON files to each other, and each carried its own copy of the checker. This is that checker, written once: it describes a file, validates it, migrates it to the next version and computes a fingerprint that is the same on every machine. No dependencies and no network. 535 automated tests, 14 fixed rules, 12 of 15 plan steps done.<br>
+      <em>A shared format and a validator for the files the workshop’s projects pass to each other.</em> Several projects pass JSON files to each other, and each carried its own copy of the checker. This is that checker, written once: it describes a file, validates it, migrates it to the next version and computes a fingerprint that is the same on every machine. No dependencies and no network. 535 automated tests, 14 fixed rules, 13 of 15 plan steps done.<br>
       <sub>Python · JSON Schema · Canonical JSON (RFC 8785) · CLI</sub><br>
       <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-artifacts">Project page</a> · <a href="https://github.com/Zeldris/galivelop-artifacts">Code</a> · <a href="https://github.com/Zeldris/galivelop-artifacts/releases/tag/v0.1.0">v0.1.0</a></sub>
     </td>
@@ -204,7 +233,7 @@ Every project as it stands today, grouped by type as on the portal’s [projects
       <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-runtime"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-runtime/portada-mini.webp" width="128" alt=""></a>
       <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-runtime">Galivelop Runtime</a></strong> · 🟡 v0.3.0 · next: the Steam Deck test<br>
       <sub><b>Local execution core</b> · Areas: Local, responsible AI</sub><br>
-      <em>The shared core of the local generators: queue, turns and a shared machine lock.</em> A small dependency-free package (<code>grun</code>) that solves once what every local AI generator needs: queueing jobs, waiting for the machine to be free, running them one at a time and keeping a record. 701 automated tests, 3 published protocols, 4 of 9 phases done.<br>
+      <em>The shared core of the local generators: queue, turns and a shared machine lock.</em> A small dependency-free package (<code>grun</code>) that solves once what every local AI generator needs: queueing jobs, waiting for the machine to be free, running them one at a time and keeping a record. 927 automated tests, 4 written protocols, 4 of 9 phases done.<br>
       <sub>Python · flock · JSON Schema</sub><br>
       <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-runtime">Project page</a> · <a href="https://github.com/Zeldris/galivelop-runtime">Code</a> · <a href="https://github.com/Zeldris/galivelop-runtime/releases/tag/v0.3.0">v0.3.0</a></sub>
     </td>
@@ -212,11 +241,11 @@ Every project as it stands today, grouped by type as on the portal’s [projects
   <tr>
     <td>
       <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-models"><img align="left" src="https://raw.githubusercontent.com/Zeldris/Portal-Galivelop/main/public/proyectos/galivelop-models/portada-mini.webp" width="128" alt=""></a>
-      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-models">Model Atlas</a></strong> · 🟡 v0.3.2 · next: measurements<br>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-models">Model Atlas</a></strong> · 🟡 v0.7.2 · next: measurements<br>
       <sub><b>Catalogue of local AI models</b> · Areas: Local, responsible AI</sub><br>
-      <em>Which model fits on which machine.</em> A single, versioned and verifiable catalogue of the local AI models the workshop uses and the machines they run on, built to answer one question: which variant of which model fits on this computer. 15 models, 2 reference machines, 4 catalogues merged into one, 241 automated tests, 4 of 5 phases done.<br>
+      <em>Which model fits on which machine.</em> A single, versioned and verifiable catalogue of the local AI models the workshop uses and the machines they run on, built to answer one question: which variant of which model fits on this computer. 15 models, 2 reference machines, 4 catalogues merged into one, 350 automated tests, 4 of 5 phases done.<br>
       <sub>Python · JSON · Hugging Face · Ollama</sub><br>
-      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-models">Project page</a> · <a href="https://github.com/Zeldris/galivelop-models">Code</a></sub>
+      <sub><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-models/atlas"><b>See the catalogue</b></a> · <a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-models">Project page</a> · <a href="https://github.com/Zeldris/galivelop-models">Code</a></sub>
     </td>
   </tr>
 </table>
@@ -225,7 +254,7 @@ Every project as it stands today, grouped by type as on the portal’s [projects
 
 <a name="downloads"></a>
 <details>
-<summary><strong>Downloads</strong> · Galivelop Terminal 1.2.5 · Marketplace beta</summary>
+<summary><strong>Downloads</strong> · Galivelop Terminal 1.6.0 · Share Dealer 0.6.0 · Marketplace beta</summary>
 <br>
 
 Each link points to the exact version and, next to it, you have the SHA256 sums to check that the file is the one we published. Also on the portal’s [downloads page](https://zeldris.github.io/Portal-Galivelop/en/descargas).
@@ -233,11 +262,20 @@ Each link points to the exact version and, next to it, you have the SHA256 sums 
 <table>
   <tr>
     <td>
-      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal">Galivelop Terminal</a></strong> · version 1.2.5<br>
-      🐧 <b>Linux</b>: <a href="https://github.com/Zeldris/galivelop-terminal/releases/download/v1.2.5/galivelop-terminal-linux.AppImage">AppImage</a> · <a href="https://github.com/Zeldris/galivelop-terminal/releases/download/v1.2.5/galivelop-terminal-linux.deb">.deb</a><br>
-      🪟 <b>Windows</b>: <a href="https://github.com/Zeldris/galivelop-terminal/releases/download/v1.2.5/galivelop-terminal-windows.exe">.exe</a><br>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-terminal">Galivelop Terminal</a></strong> · version 1.6.0<br>
+      🐧 <b>Linux</b>: <a href="https://github.com/Zeldris/galivelop-terminal/releases/download/v1.6.0/galivelop-terminal-linux.AppImage">AppImage</a> · <a href="https://github.com/Zeldris/galivelop-terminal/releases/download/v1.6.0/galivelop-terminal-linux.deb">.deb</a><br>
+      🪟 <b>Windows</b>: <a href="https://github.com/Zeldris/galivelop-terminal/releases/download/v1.6.0/galivelop-terminal-windows.exe">.exe</a><br>
       <sub>Windows may warn you with SmartScreen because the installer is not signed yet. You can check its SHA256 sum before opening it.</sub><br>
-      <sub><a href="https://github.com/Zeldris/galivelop-terminal/releases/download/v1.2.5/SHA256SUMS">SHA256 sums</a></sub>
+      <sub><a href="https://github.com/Zeldris/galivelop-terminal/releases/download/v1.6.0/SHA256SUMS">SHA256 sums</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <strong><a href="https://zeldris.github.io/Portal-Galivelop/en/proyectos/galivelop-shared-dealer">Galivelop Share Dealer</a></strong> · version 0.6.0<br>
+      🐧 <b>Linux</b>: <a href="https://github.com/Zeldris/galivelop-shared-dealer/releases/download/v0.6.0/gvsd-app_0.6.0_x86_64.AppImage">AppImage</a> · <a href="https://github.com/Zeldris/galivelop-shared-dealer/releases/download/v0.6.0/gvsd-app_0.6.0_amd64.deb">.deb</a><br>
+      🪟 <b>Windows</b>: <a href="https://github.com/Zeldris/galivelop-shared-dealer/releases/download/v0.6.0/gvsd-app_0.6.0_x64-setup.exe">.exe</a><br>
+      <sub>Windows may warn you with SmartScreen because the installer is not signed yet. You can check its SHA256 sum before opening it.</sub><br>
+      <sub><a href="https://github.com/Zeldris/galivelop-shared-dealer/releases/download/v0.6.0/SHA256SUMS">SHA256 sums</a></sub>
     </td>
   </tr>
   <tr>
@@ -257,11 +295,11 @@ Each link points to the exact version and, next to it, you have the SHA256 sums 
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/coming-soon-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/coming-soon-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/coming-soon-dark.svg">
-  <img src="assets/coming-soon-light.svg" alt="Phases done: Forge 1 of 8, Watch 1 of 7, ADE 1 of 6, Marketplace 3 of 7, Share Dealer 4 of 10" width="100%">
+  <img src="assets/coming-soon-light.svg" alt="Phases done: Forge 1 of 8, Watch 1 of 7, ADE 2 of 6" width="100%">
 </picture>
 
 <details>
-<summary><strong>Coming soon</strong> · what the five projects are</summary>
+<summary><strong>Coming soon</strong> · what the three projects are</summary>
 <br>
 
 Projects already under way that don’t have their own page on the portal yet.
@@ -270,12 +308,8 @@ Projects already under way that don’t have their own page on the portal yet.
   A data and fine-tuning factory for the workshop’s local models.
 - **Galivelop Watch** · Tool · 1 of 7 phases · next: reading the watch logs<br>
   A report on the temperatures, memory and cooling pauses of each local job.
-- **[Galivelop ADE](https://github.com/Zeldris/galivelop-ade)** · Tool · 1 of 6 phases · next: the terminal inside the application<br>
+- **[Galivelop ADE](https://github.com/Zeldris/galivelop-ade)** · Tool · 2 of 6 phases · next: local models, with a shared graphics card<br>
   A local development environment for working with agents on your repos: the workflow status, the changes and the approvals, in a single window.
-- **[Galivelop Marketplace](https://github.com/Zeldris/galivelop-marketplace)** · Tool · 3 of 7 phases · next: the Windows client<br>
-  A single place to download the Galivelop products: each project’s installer, with its checksum. Already open as a [beta](#downloads).
-- **[Galivelop Share Dealer](https://github.com/Zeldris/galivelop-shared-dealer)** · Tool · 4 of 10 phases · next: ordering assets with their files<br>
-  When one repo needs something from another, it asks here: the message is kept, reaches its destination and is tracked until it is closed.
 
 </details>
 
@@ -336,8 +370,8 @@ I’m **Álvaro García Graña**, founder of Galivelop and a full-stack develope
 - **Local, responsible AI**: models that run on each person’s own machine, with no accounts or per-use costs, used where they truly add value. <sub>Tarkor · toVeriAI · Galivelop IG · Voice Generator · Worlds · Runtime · Model Atlas</sub>
 - **Worlds that live on their own**: simulated factions, economies and ecosystems that move forward even when nobody is watching, with AI telling the story. <sub>Tarkor · Worlds</sub>
 - **Verifiable information**: metrics that explain why content deserves more or less trust, instead of handing down verdicts. <sub>toVeriAI</sub>
-- **From prototype to product**: interface, server, data, testing and deployment, taking an idea all the way to the people who will use it. <sub>Tarkor · toVeriAI · Galivelop IG · GVTerm</sub>
-- **A method for working with AI**: how to work with AI agents for weeks without losing the thread: handoffs, review and measured spend, and sharing what works. <sub>Galivelop-workflow · Artifacts</sub>
+- **From prototype to product**: interface, server, data, testing and deployment, taking an idea all the way to the people who will use it. <sub>Tarkor · toVeriAI · Galivelop IG · Galivelop Terminal · Marketplace</sub>
+- **A method for working with AI**: how to work with AI agents for weeks without losing the thread: handoffs, review and measured spend, and sharing what works. <sub>Galivelop-workflow · Share Dealer · Artifacts</sub>
 
 </details>
 
@@ -399,12 +433,14 @@ I’m **Álvaro García Graña**, founder of Galivelop and a full-stack develope
 </picture>
 </p>
 
-- 💼 **Business**: use the [contact form](https://galivelop.com/contact) or write to [alvarogarciagrana@gmail.com](mailto:alvarogarciagrana@gmail.com). We reply within 5 working days.
+- 💼 **Business**: use the [contact form](https://galivelop.com/contact) or write to [contact@galivelop.com](mailto:contact@galivelop.com). We reply within 5 working days.
 - 🛠️ **Workshop**: [join](https://zeldris.github.io/Portal-Galivelop/en/participa/unirse), [propose a project](https://zeldris.github.io/Portal-Galivelop/en/participa/proponer) or chat with us on [Discord](https://discord.gg/aum5n9UteR).
 - 📰 **toVeriAI support**: [web.admin.toveriai@gmail.com](mailto:web.admin.toveriai@gmail.com)
 
 <p align="center">
   <a href="https://galivelop.com">galivelop.com</a> ·
+  <a href="https://www.youtube.com/@galivelop">YouTube</a> ·
+  <a href="https://mastodon.social/@galivelop">Mastodon</a> ·
   <a href="https://www.linkedin.com/in/%C3%A1lvaro-garc%C3%ADa-gra%C3%B1a-b4538117b">LinkedIn</a> ·
   <a href="https://discord.gg/aum5n9UteR">Discord</a> ·
   <a href="https://www.reddit.com/user/Alvaro-Garcia-Grana">Reddit</a> ·
