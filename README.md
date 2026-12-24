@@ -56,8 +56,26 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top"><b><a href="https://orienteed.com/">Orienteed</a></b><br><sub>Galivelop Workflow · Terminal · Share Dealer</sub></td>
-    <td width="50%" valign="top"><b><a href="https://voapsicologia.es/">VOA Psicología</a></b><br><sub>Galivelop Workflow · Image Generator</sub></td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://orienteed.com/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/client-orienteed-dark.svg">
+          <img src="assets/client-orienteed-light.svg" width="52" alt="">
+        </picture><br>
+        <b>Orienteed</b>
+      </a><br>
+      <sub>Galivelop Workflow · Terminal · Share Dealer</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://voapsicologia.es/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/client-voa-dark.svg">
+          <img src="assets/client-voa-light.svg" width="98" alt="">
+        </picture><br>
+        <b>VOA Psicología</b>
+      </a><br>
+      <sub>Galivelop Workflow · Image Generator</sub>
+    </td>
   </tr>
 </table>
 

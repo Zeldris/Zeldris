@@ -493,6 +493,25 @@ def balizas(t, fuentes, movil):
 '''
 
 
+# Monogramas de las empresas con las que trabaja Galivelop: los mismos trazos que en galivelop.com
+# (src/components/ClientMark.tsx de Zeldris/galivelop). Imitan su logo, no son el archivo original.
+CLIENTES = {  # slug: (viewBox, trazos); los dos con el mismo alto para que salgan a la misma escala
+    'orienteed': ('0 -2 64 68', '<circle cx="30" cy="35" r="19" stroke-width="9"/>'
+                  '<path d="M37.2 7.9A28 28 0 0 1 56.3 25.4" stroke-width="5"/>'),
+    'voa': ('0 0 120 68', '<path d="M6 6L20 46L34 6" stroke-width="2.5"/>'
+            '<path d="M45.9 11.9A20 20 0 1 1 40 26" stroke-width="5"/>'
+            '<path d="M86 46L100 6L114 46" stroke-width="2.5"/><path d="M30 60L90 60" stroke-width="1.5"/>'),
+}
+
+
+def clientes(t):
+    for slug, (caja, trazos) in CLIENTES.items():
+        ancho, alto = caja.split()[2:]
+        yield slug, (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{caja}" width="{ancho}" height="{alto}">'
+                     f'<g fill="none" stroke="{t["tinta"]}" stroke-linecap="round" stroke-linejoin="round">'
+                     f'{trazos}</g></svg>')
+
+
 def iconos(portal):
     for nombre, origen in ICONOS.items():
         svg = (portal / f'src/assets/iconos/{origen}.svg').read_text()
@@ -512,6 +531,8 @@ def main():
     portal, fuentes = Path(sys.argv[1]), Path(sys.argv[2])
     for tema, t in TEMAS.items():
         (SALIDA / f'banner-{tema}.svg').write_text(banner(t, portal, fuentes))
+        for slug, svg in clientes(t):
+            (SALIDA / f'client-{slug}-{tema}.svg').write_text(svg)
         (SALIDA / f'approach-{tema}.svg').write_text(diagrama(t, fuentes))
         (SALIDA / f'banner-mobile-{tema}.svg').write_text(banner_movil(t, portal, fuentes))
         (SALIDA / f'approach-mobile-{tema}.svg').write_text(diagrama_movil(t, fuentes))
